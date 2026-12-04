@@ -89,10 +89,8 @@ rt {
 /* 漢字選択エリア */
 #kanjiList {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 8px;
-    max-height: 300px;
-    overflow-y: auto;
     padding: 4px;
     align-items: start;
 }
@@ -181,7 +179,6 @@ rt {
 
     #kanjiList {
         gap: 6px;
-        max-height: 280px;
     }
 
     .kanji-group {
