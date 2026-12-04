@@ -327,9 +327,18 @@
 
                     ruby.append(blank);
 
+               } else if (revealAnswer && allowedKanji.has(char)) {
+
+                    // 解答となる漢字を赤字・太字で表示
+                    const answer = document.createElement("span");
+                    answer.className = "answer";
+                    answer.textContent = char;
+
+                    ruby.append(answer);
+
                 } else {
 
-                    // 漢字や送り仮名を表示
+                    // 出題対象外の漢字や送り仮名を通常表示
                     ruby.append(char);
                 }
             }
