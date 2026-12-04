@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>漢字れんしゅう</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>漢字れんしゅう</h1>
+
+    <h3>れんしゅうする漢字</h3>
+
+    <button onclick="selectAll(true)">全選択</button>
+    <button onclick="selectAll(false)">全解除</button>
+
+    <div id="kanjiList"></div>
+
+    <h3>1漢字あたりの問題数</h3>
+
+    <select id="questionCount">
+        <option value="1">1問</option>
+        <option value="3">3問</option>
+        <option value="5" selected>5問</option>
+        <option value="10">10問</option>
+        <option value="all">全部</option>
+    </select>
+
+    <button onclick="generate()" id="generateButton" disabled>
+        問題をつくる
+    </button>
+
+    <hr>
+
+    <p id="progress"></p>
+    <h2 id="question"></h2>
+
+    <button onclick="showAnswer()">解答を見る</button>
+    <button onclick="showMeaning()">意味を見る</button>
+    <button onclick="nextQuestion()">次の問題</button>
+
+    <p id="meaning"></p>
+
+    <script>
+
+        // 全教材データ
+        let words = [];
+
+        // 空欄にできる漢字の集合
+        let allowedKanji = new Set();
+
+        // 出題対象の上限学年
+        const targetGrade = 3;
+
+        // 抽出された問題
+        let questions = [];
+
+        // 現在の問題番号
+        let currentIndex = 0;
+
+
+        // ========================================
+        // JSONファイルの読み込み
+        // ========================================
+
+        async function loadWords() {
+
+            // 教材データの読み込み
+            const response = await fetch("words.json");
+            words = await response.json();
+
+            // 学年別漢字データの読み込み
+            const gradeResponse = await fetch("grades.json");
+            const grades = await gradeResponse.json();
+
+            // 指定学年までの漢字を登録
+            allowedKanji.clear();
+
+            for (let grade = 1; grade <= targetGrade; grade++) {
+                for (const kanji of grades[grade]) {
+                    allowedKanji.add(kanji);
+                }
+            }
+
+            // 単元データの読み込み
+            const unitResponse = await fetch("units.json");
+            const units = await unitResponse.json();
+
+            // 単元ごとの漢字選択欄を生成
+            createKanjiList(units);
+
+            // 確認用
+            console.log("教材数:", words.length);
+            console.log("出題可能漢字数:", allowedKanji.size);
+            console.log("単元数:", units.length);
+
+            // 読み込み完了後に出題ボタンを有効化
+            document.getElementById("generateButton")
+                .disabled = false;
+        }
+
+
+        // ========================================
+        // 単元ごとの漢字選択欄を生成
+        // ========================================
+
+        function createKanjiList(units) {
+
+            const list = document.getElementById("kanjiList");
+
+            list.replaceChildren();
+
+            for (const unit of units) {
+
+                // 単元全体を囲む要素
+                const group = document.createElement("div");
+                group.className = "kanji-group";
+
+                // 単元名とボタンを並べる要素
+                const header = document.createElement("div");
+                header.className = "group-header";
+
+                // 単元名
+                const title = document.createElement("h3");
+                title.textContent = unit.name;
+
+                // 全チェックボタン
+                const checkButton = document.createElement("button");
+                checkButton.textContent = "全";
+                checkButton.onclick = () => selectGroup(group, true);
+
+                // 解除ボタン
+                const clearButton = document.createElement("button");
+                clearButton.textContent = "解除";
+                clearButton.onclick = () => selectGroup(group, false);
+
+                header.append(title, checkButton, clearButton);
+
+                group.append(header);
+
+                // 漢字を格子状に並べる要素
+                const grid = document.createElement("div");
+                grid.className = "kanji-grid";
+
+                for (const kanji of unit.kanji) {
+
+                    const label = document.createElement("label");
+                    label.className = "kanji-option";
+
+                    const checkbox = document.createElement("input");
+                    checkbox.type = "checkbox";
+                    checkbox.name = "targetKanji";
+                    checkbox.value = kanji;
+
+                    label.append(checkbox);
+                    label.append(kanji);
+
+                    grid.append(label);
+                }
+
+                group.append(grid);
+                list.append(group);
+            }
+        }
+
+
+        // ========================================
+        // 全選択・全解除
+        // ========================================
+
+        function selectAll(checked) {
+
+            const checkboxes = document.querySelectorAll(
+                'input[name="targetKanji"]'
+            );
+
+            for (const checkbox of checkboxes) {
+                checkbox.checked = checked;
+            }
+        }
+
+
+        // ========================================
+        // 単元ごとの全選択・全解除
+        // ========================================
+
+        function selectGroup(group, checked) {
+
+            const checkboxes = group.querySelectorAll(
+                'input[name="targetKanji"]'
+            );
+
+            for (const checkbox of checkboxes) {
+                checkbox.checked = checked;
+            }
+        }
+
+
+        // ========================================
+        // 配列のランダム並べ替え
+        // ========================================
+
+        function shuffle(array) {
+
+            for (let i = array.length - 1; i > 0; i--) {
+
+                const j = Math.floor(Math.random() * (i + 1));
+
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+
+            return array;
+        }
+
+
+        // ========================================
+        // 選択された漢字から問題を抽出
+        // ========================================
+
+        function generate() {
+
+            // チェックされた漢字を取得
+            const selected = document.querySelectorAll(
+                'input[name="targetKanji"]:checked'
+            );
+
+            // 重複した漢字を除外
+            const kanji = [...new Set(
+                [...selected].map(c => c.value)
+            )];
+
+            // 1漢字あたりの問題数
+            const count = document
+                .getElementById("questionCount").value;
+
+            questions = [];
+
+            // 出題済みの語句を管理
+            const usedWords = new Set();
+
+            // 漢字ごとに問題を抽出
+            for (const char of kanji) {
+
+                const candidates = words.filter(item =>
+                    item.word.includes(char) &&
+                    !usedWords.has(item.word) &&
+                    [...item.word].some(c => allowedKanji.has(c))
+                );
+
+                shuffle(candidates);
+
+                // 指定された問題数だけ取り出す
+                const picked = count === "all"
+                    ? candidates
+                    : candidates.slice(0, Number(count));
+
+                for (const item of picked) {
+
+                    if (usedWords.has(item.word)) continue;
+
+                    questions.push(item);
+                    usedWords.add(item.word);
+                }
+            }
+
+            // 全体をランダムに並べ替え
+            shuffle(questions);
+
+            currentIndex = 0;
+
+            showQuestion();
+        }
+
+
+        // ========================================
+        // 問題文の組み立て
+        // ========================================
+
+        function renderQuestion(q, revealAnswer = false) {
+
+            const question = document.getElementById("question");
+
+            // 現在の表示を消す
+            question.replaceChildren();
+
+            // 語句の前の文章
+            question.append(q.before);
+
+            // 振り仮名付きの要素を作る
+            const ruby = document.createElement("ruby");
+
+            // 語句を一文字ずつ処理
+            for (const char of q.word) {
+
+                if (!revealAnswer && allowedKanji.has(char)) {
+
+                    // 空欄のマスを作る
+                    const blank = document.createElement("span");
+                    blank.className = "blank";
+
+                    ruby.append(blank);
+
+                } else {
+
+                    // 漢字や送り仮名を表示
+                    ruby.append(char);
+                }
+            }
+
+            // 読み仮名を作る
+            const rt = document.createElement("rt");
+            rt.textContent = q.reading;
+
+            ruby.append(rt);
+
+            // 問題文に追加
+            question.append(ruby);
+
+            // 語句の後の文章
+            question.append(q.after);
+        }
+
+
+        // ========================================
+        // 問題の表示
+        // ========================================
+
+        function showQuestion() {
+
+            // 問題番号を表示
+            document.getElementById("progress").textContent =
+                questions.length > 0
+                    ? `第 ${currentIndex + 1} 問 / 全 ${questions.length} 問`
+                    : "";
+
+            // 意味の表示をリセット
+            document.getElementById("meaning").textContent = "";
+
+            if (questions.length === 0) {
+
+                document.getElementById("question")
+                    .textContent = "問題がありません。";
+
+                return;
+            }
+
+            const q = questions[currentIndex];
+
+            renderQuestion(q);
+        }
+
+
+        // ========================================
+        // 解答の表示
+        // ========================================
+
+        function showAnswer() {
+
+            if (questions.length === 0) return;
+
+            const q = questions[currentIndex];
+
+            renderQuestion(q, true);
+        }
+
+
+        // ========================================
+        // 意味の表示
+        // ========================================
+
+        function showMeaning() {
+
+            if (questions.length === 0) return;
+
+            document.getElementById("meaning")
+                .textContent = questions[currentIndex].meaning;
+        }
+
+
+        // ========================================
+        // 次の問題へ
+        // ========================================
+
+        function nextQuestion() {
+
+            if (questions.length === 0) return;
+
+            currentIndex =
+                (currentIndex + 1) % questions.length;
+
+            showQuestion();
+        }
+
+
+        // ========================================
+        // アプリ起動時の処理
+        // ========================================
+
+        loadWords().catch(error => {
+
+            document.getElementById("question")
+                .textContent = "教材の読み込みに失敗しました。";
+
+            console.error(error);
+        });
+
+    </script>
+
+</body>
+</html>

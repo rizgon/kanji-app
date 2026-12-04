@@ -1,0 +1,6394 @@
+[
+  {
+    "word": "葉",
+    "reading": "は",
+    "before": "木の",
+    "after": "が落ちる。",
+    "meaning": "植物の茎や枝についている部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "葉っぱ",
+    "reading": "はっぱ",
+    "before": "大きな",
+    "after": "を拾う。",
+    "meaning": "葉のこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "言葉",
+    "reading": "ことば",
+    "before": "やさしい",
+    "after": "をかける。",
+    "meaning": "気持ちや考えを伝えるためのもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "落ち葉",
+    "reading": "おちば",
+    "before": "庭の",
+    "after": "を集める。",
+    "meaning": "木から落ちた葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "紅葉",
+    "reading": "こうよう",
+    "before": "秋の山で",
+    "after": "を楽しむ。",
+    "meaning": "葉が赤や黄色に変わること。もみじとも読み、カエデの仲間などを指す。",
+    "difficulty": 2
+  },
+  {
+    "word": "葉書",
+    "reading": "はがき",
+    "before": "友だちに",
+    "after": "を送る。",
+    "meaning": "封筒に入れずに送れるカード。",
+    "difficulty": 2
+  },
+  {
+    "word": "茶葉",
+    "reading": "ちゃば",
+    "before": "急須に",
+    "after": "を入れる。",
+    "meaning": "お茶をいれるための葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "針葉樹",
+    "reading": "しんようじゅ",
+    "before": "マツは",
+    "after": "の仲間だ。",
+    "meaning": "針のように細い葉を持つ木の仲間。",
+    "difficulty": 3
+  },
+  {
+    "word": "葉脈",
+    "reading": "ようみゃく",
+    "before": "葉の",
+    "after": "を観察する。",
+    "meaning": "葉の中を通るすじ。",
+    "difficulty": 3
+  },
+  {
+    "word": "葉緑体",
+    "reading": "ようりょくたい",
+    "before": "植物の細胞には",
+    "after": "がある。",
+    "meaning": "光を使って養分を作る細胞の中の部分。",
+    "difficulty": 3
+  },
+  {
+    "word": "起きる",
+    "reading": "おきる",
+    "before": "朝六時に",
+    "after": "。",
+    "meaning": "眠りから覚める。",
+    "difficulty": 1
+  },
+  {
+    "word": "起こす",
+    "reading": "おこす",
+    "before": "弟を",
+    "after": "。",
+    "meaning": "眠っている人を目覚めさせる。",
+    "difficulty": 1
+  },
+  {
+    "word": "起き上がる",
+    "reading": "おきあがる",
+    "before": "布団から",
+    "after": "。",
+    "meaning": "寝た姿勢から体を起こす。",
+    "difficulty": 1
+  },
+  {
+    "word": "起立",
+    "reading": "きりつ",
+    "before": "号令で",
+    "after": "する。",
+    "meaning": "立ち上がること。",
+    "difficulty": 2
+  },
+  {
+    "word": "早起き",
+    "reading": "はやおき",
+    "before": "明日は",
+    "after": "をする。",
+    "meaning": "朝早く起きること。",
+    "difficulty": 2
+  },
+  {
+    "word": "起点",
+    "reading": "きてん",
+    "before": "駅を",
+    "after": "にして歩く。",
+    "meaning": "出発する場所や点。",
+    "difficulty": 2
+  },
+  {
+    "word": "起こる",
+    "reading": "おこる",
+    "before": "地震が",
+    "after": "。",
+    "meaning": "出来事が発生する。",
+    "difficulty": 2
+  },
+  {
+    "word": "起源",
+    "reading": "きげん",
+    "before": "文字の",
+    "after": "を調べる。",
+    "meaning": "物事の始まり。",
+    "difficulty": 3
+  },
+  {
+    "word": "起伏",
+    "reading": "きふく",
+    "before": "山道は",
+    "after": "が激しい。",
+    "meaning": "土地などの高低の変化。",
+    "difficulty": 3
+  },
+  {
+    "word": "起床",
+    "reading": "きしょう",
+    "before": "毎朝の",
+    "after": "時刻を記録する。",
+    "meaning": "眠りから覚めて床を離れること。",
+    "difficulty": 3
+  },
+  {
+    "word": "速い",
+    "reading": "はやい",
+    "before": "走るのが",
+    "after": "。",
+    "meaning": "動きにかかる時間が短い。",
+    "difficulty": 1
+  },
+  {
+    "word": "速さ",
+    "reading": "はやさ",
+    "before": "車の",
+    "after": "を比べる。",
+    "meaning": "動く勢いの程度。",
+    "difficulty": 1
+  },
+  {
+    "word": "速める",
+    "reading": "はやめる",
+    "before": "歩く速度を",
+    "after": "。",
+    "meaning": "動きを速くする。",
+    "difficulty": 1
+  },
+  {
+    "word": "速度",
+    "reading": "そくど",
+    "before": "車の",
+    "after": "を落とす。",
+    "meaning": "動く速さ。",
+    "difficulty": 2
+  },
+  {
+    "word": "高速",
+    "reading": "こうそく",
+    "before": "電車が",
+    "after": "で走る。",
+    "meaning": "非常に速いこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "快速",
+    "reading": "かいそく",
+    "before": "駅で",
+    "after": "電車に乗る。",
+    "meaning": "速く進むこと。停車駅が少ない電車の種類にも使う。",
+    "difficulty": 2
+  },
+  {
+    "word": "速達",
+    "reading": "そくたつ",
+    "before": "手紙を",
+    "after": "で送る。",
+    "meaning": "郵便物を通常より早く届ける仕組み。",
+    "difficulty": 2
+  },
+  {
+    "word": "加速",
+    "reading": "かそく",
+    "before": "坂道で自転車が",
+    "after": "する。",
+    "meaning": "速度が増すこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "秒速",
+    "reading": "びょうそく",
+    "before": "風は",
+    "after": "十メートルだ。",
+    "meaning": "一秒あたりに進む距離。",
+    "difficulty": 3
+  },
+  {
+    "word": "速報",
+    "reading": "そくほう",
+    "before": "地震の",
+    "after": "が出た。",
+    "meaning": "知らせをすばやく伝えること。",
+    "difficulty": 3
+  },
+  {
+    "word": "面",
+    "reading": "めん",
+    "before": "箱の一つの",
+    "after": "に絵を描く。",
+    "meaning": "物の表側の平らな部分など。おもてとも読む。",
+    "difficulty": 1
+  },
+  {
+    "word": "お面",
+    "reading": "おめん",
+    "before": "祭りで",
+    "after": "を買う。",
+    "meaning": "顔につけるもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "画面",
+    "reading": "がめん",
+    "before": "テレビの",
+    "after": "を見る。",
+    "meaning": "映像や文字が表示される部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "地面",
+    "reading": "じめん",
+    "before": "雨で",
+    "after": "がぬれた。",
+    "meaning": "土地の表面。",
+    "difficulty": 2
+  },
+  {
+    "word": "正面",
+    "reading": "しょうめん",
+    "before": "建物の",
+    "after": "に立つ。",
+    "meaning": "物のまっすぐ前。",
+    "difficulty": 2
+  },
+  {
+    "word": "場面",
+    "reading": "ばめん",
+    "before": "好きな",
+    "after": "を絵に描く。",
+    "meaning": "物語などの一つの状況。",
+    "difficulty": 2
+  },
+  {
+    "word": "表面",
+    "reading": "ひょうめん",
+    "before": "水の",
+    "after": "が光る。",
+    "meaning": "物の外側。",
+    "difficulty": 2
+  },
+  {
+    "word": "面積",
+    "reading": "めんせき",
+    "before": "四角形の",
+    "after": "を求める。",
+    "meaning": "平らな部分の広さ。",
+    "difficulty": 3
+  },
+  {
+    "word": "局面",
+    "reading": "きょくめん",
+    "before": "試合は大切な",
+    "after": "を迎えた。",
+    "meaning": "物事が進む中でのある状況。",
+    "difficulty": 3
+  },
+  {
+    "word": "面影",
+    "reading": "おもかげ",
+    "before": "古い町に昔の",
+    "after": "が残る。",
+    "meaning": "以前の姿を思い出させる様子。",
+    "difficulty": 3
+  },
+  {
+    "word": "向く",
+    "reading": "むく",
+    "before": "右を",
+    "after": "。",
+    "meaning": "ある方向に顔や体を動かす。",
+    "difficulty": 1
+  },
+  {
+    "word": "向こう",
+    "reading": "むこう",
+    "before": "川の",
+    "after": "に家がある。",
+    "meaning": "離れた反対側。",
+    "difficulty": 1
+  },
+  {
+    "word": "向かう",
+    "reading": "むかう",
+    "before": "駅へ",
+    "after": "。",
+    "meaning": "ある場所を目指して進む。",
+    "difficulty": 1
+  },
+  {
+    "word": "方向",
+    "reading": "ほうこう",
+    "before": "進む",
+    "after": "を決める。",
+    "meaning": "どちらへ向かうか。",
+    "difficulty": 2
+  },
+  {
+    "word": "向き",
+    "reading": "むき",
+    "before": "いすの",
+    "after": "を変える。",
+    "meaning": "物が向いている方向。",
+    "difficulty": 2
+  },
+  {
+    "word": "向日葵",
+    "reading": "ひまわり",
+    "before": "庭に",
+    "after": "が咲いた。",
+    "meaning": "夏に大きな黄色い花を咲かせる植物。",
+    "difficulty": 2
+  },
+  {
+    "word": "前向き",
+    "reading": "まえむき",
+    "before": "失敗しても",
+    "after": "に考える。",
+    "meaning": "よい方向へ進もうとする様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "向上",
+    "reading": "こうじょう",
+    "before": "練習で技術が",
+    "after": "する。",
+    "meaning": "よりよくなること。",
+    "difficulty": 3
+  },
+  {
+    "word": "傾向",
+    "reading": "けいこう",
+    "before": "気温が上がる",
+    "after": "がある。",
+    "meaning": "ある方向へ変化しやすい様子。",
+    "difficulty": 3
+  },
+  {
+    "word": "意向",
+    "reading": "いこう",
+    "before": "本人の",
+    "after": "を確かめる。",
+    "meaning": "どうしたいかという考え。",
+    "difficulty": 3
+  },
+  {
+    "word": "緑",
+    "reading": "みどり",
+    "before": "山が",
+    "after": "に染まる。",
+    "meaning": "草や葉のような色。",
+    "difficulty": 1
+  },
+  {
+    "word": "緑色",
+    "reading": "みどりいろ",
+    "before": "葉を",
+    "after": "でぬる。",
+    "meaning": "草や葉のような色。",
+    "difficulty": 1
+  },
+  {
+    "word": "黄緑",
+    "reading": "きみどり",
+    "before": "若い葉は",
+    "after": "だ。",
+    "meaning": "黄色に近い緑。",
+    "difficulty": 1
+  },
+  {
+    "word": "緑茶",
+    "reading": "りょくちゃ",
+    "before": "食後に",
+    "after": "を飲む。",
+    "meaning": "茶の葉から作る緑がかったお茶。",
+    "difficulty": 2
+  },
+  {
+    "word": "新緑",
+    "reading": "しんりょく",
+    "before": "春の",
+    "after": "が美しい。",
+    "meaning": "春から初夏の新しい緑の葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "緑地",
+    "reading": "りょくち",
+    "before": "町に",
+    "after": "を増やす。",
+    "meaning": "草や木が育つ土地。",
+    "difficulty": 2
+  },
+  {
+    "word": "緑黄色野菜",
+    "reading": "りょくおうしょくやさい",
+    "before": "食事に",
+    "after": "を取り入れる。",
+    "meaning": "色の濃い野菜のうち一定の基準を満たすもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "緑化",
+    "reading": "りょっか",
+    "before": "町の",
+    "after": "を進める。",
+    "meaning": "草や木を植えて緑を増やすこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "常緑樹",
+    "reading": "じょうりょくじゅ",
+    "before": "冬でも",
+    "after": "には葉がある。",
+    "meaning": "一年中緑の葉をつける木。",
+    "difficulty": 3
+  },
+  {
+    "word": "緑青",
+    "reading": "ろくしょう",
+    "before": "銅像に",
+    "after": "が生じた。",
+    "meaning": "銅の表面にできる青緑色のさび。",
+    "difficulty": 3
+  },
+  {
+    "word": "感想",
+    "reading": "かんそう",
+    "before": "本の",
+    "after": "を書く。",
+    "meaning": "何かを見たり聞いたりして思ったこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "感じる",
+    "reading": "かんじる",
+    "before": "風を冷たく",
+    "after": "。",
+    "meaning": "心や体で受け取る。",
+    "difficulty": 1
+  },
+  {
+    "word": "感謝",
+    "reading": "かんしゃ",
+    "before": "友だちに",
+    "after": "する。",
+    "meaning": "ありがたいと思うこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "感動",
+    "reading": "かんどう",
+    "before": "映画を見て",
+    "after": "した。",
+    "meaning": "心が強く動かされること。",
+    "difficulty": 2
+  },
+  {
+    "word": "感覚",
+    "reading": "かんかく",
+    "before": "指先の",
+    "after": "を確かめる。",
+    "meaning": "体で物事を感じ取る働き。",
+    "difficulty": 2
+  },
+  {
+    "word": "感染",
+    "reading": "かんせん",
+    "before": "病気の",
+    "after": "を防ぐ。",
+    "meaning": "病原体が体に入り増えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "実感",
+    "reading": "じっかん",
+    "before": "春の訪れを",
+    "after": "する。",
+    "meaning": "本当にそうだと感じること。",
+    "difficulty": 2
+  },
+  {
+    "word": "感情",
+    "reading": "かんじょう",
+    "before": "自分の",
+    "after": "を言葉にする。",
+    "meaning": "喜びや怒りなどの心の動き。",
+    "difficulty": 3
+  },
+  {
+    "word": "直感",
+    "reading": "ちょっかん",
+    "before": "最初の",
+    "after": "を信じる。",
+    "meaning": "深く考えずに感じ取ること。",
+    "difficulty": 3
+  },
+  {
+    "word": "共感",
+    "reading": "きょうかん",
+    "before": "物語の主人公に",
+    "after": "する。",
+    "meaning": "相手の気持ちや考えに同じように感じること。",
+    "difficulty": 3
+  },
+  {
+    "word": "豆",
+    "reading": "まめ",
+    "before": "畑で",
+    "after": "を育てる。",
+    "meaning": "大豆などの植物の種。",
+    "difficulty": 1
+  },
+  {
+    "word": "豆まき",
+    "reading": "まめまき",
+    "before": "節分に",
+    "after": "をする。",
+    "meaning": "節分などに豆をまく行事。",
+    "difficulty": 1
+  },
+  {
+    "word": "枝豆",
+    "reading": "えだまめ",
+    "before": "ゆでた",
+    "after": "を食べる。",
+    "meaning": "まだ青いうちに収穫した大豆。",
+    "difficulty": 1
+  },
+  {
+    "word": "大豆",
+    "reading": "だいず",
+    "before": "納豆は",
+    "after": "から作る。",
+    "meaning": "豆腐などの原料になる豆。",
+    "difficulty": 2
+  },
+  {
+    "word": "豆腐",
+    "reading": "とうふ",
+    "before": "みそ汁に",
+    "after": "を入れる。",
+    "meaning": "大豆から作る柔らかい食品。",
+    "difficulty": 2
+  },
+  {
+    "word": "納豆",
+    "reading": "なっとう",
+    "before": "朝ご飯に",
+    "after": "を食べる。",
+    "meaning": "大豆を発酵させた食品。",
+    "difficulty": 2
+  },
+  {
+    "word": "小豆",
+    "reading": "あずき",
+    "before": "あんこを",
+    "after": "から作る。",
+    "meaning": "赤い色の小さな豆。",
+    "difficulty": 2
+  },
+  {
+    "word": "豆知識",
+    "reading": "まめちしき",
+    "before": "動物の",
+    "after": "を読む。",
+    "meaning": "ちょっとした役立つ知識。",
+    "difficulty": 3
+  },
+  {
+    "word": "豆類",
+    "reading": "まめるい",
+    "before": "食事に",
+    "after": "を取り入れる。",
+    "meaning": "大豆や小豆などの豆の仲間。",
+    "difficulty": 3
+  },
+  {
+    "word": "豆乳",
+    "reading": "とうにゅう",
+    "before": "牛乳の代わりに",
+    "after": "を使う。",
+    "meaning": "大豆から作る白い飲み物。",
+    "difficulty": 3
+  },
+  {
+    "word": "物",
+    "reading": "もの",
+    "before": "大切な",
+    "after": "をしまう。",
+    "meaning": "形のあるものなど。",
+    "difficulty": 1
+  },
+  {
+    "word": "食べ物",
+    "reading": "たべもの",
+    "before": "好きな",
+    "after": "を選ぶ。",
+    "meaning": "食べられるもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "動物",
+    "reading": "どうぶつ",
+    "before": "いろいろな",
+    "after": "を観察する。",
+    "meaning": "人や犬などの生き物の仲間。",
+    "difficulty": 1
+  },
+  {
+    "word": "植物",
+    "reading": "しょくぶつ",
+    "before": "庭で",
+    "after": "を育てる。",
+    "meaning": "草や木などの生き物。",
+    "difficulty": 2
+  },
+  {
+    "word": "荷物",
+    "reading": "にもつ",
+    "before": "旅行の",
+    "after": "をまとめる。",
+    "meaning": "運ぶためにまとめたもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "物語",
+    "reading": "ものがたり",
+    "before": "昔の",
+    "after": "を読む。",
+    "meaning": "出来事を語った話。",
+    "difficulty": 2
+  },
+  {
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "before": "学校に",
+    "after": "をした。",
+    "meaning": "持ってくるのを忘れたもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "物質",
+    "reading": "ぶっしつ",
+    "before": "水は身近な",
+    "after": "だ。",
+    "meaning": "物を作っている材料となるもの。",
+    "difficulty": 3
+  },
+  {
+    "word": "物価",
+    "reading": "ぶっか",
+    "before": "町の",
+    "after": "が上がった。",
+    "meaning": "品物やサービスの値段の全体的な水準。",
+    "difficulty": 3
+  },
+  {
+    "word": "物資",
+    "reading": "ぶっし",
+    "before": "被災地へ",
+    "after": "を届ける。",
+    "meaning": "生活や活動に必要な品物。",
+    "difficulty": 3
+  },
+  {
+    "word": "様子",
+    "reading": "ようす",
+    "before": "庭の",
+    "after": "を見る。",
+    "meaning": "物事の状態やありさま。",
+    "difficulty": 1
+  },
+  {
+    "word": "王様",
+    "reading": "おうさま",
+    "before": "物語に",
+    "after": "が出てくる。",
+    "meaning": "国を治める王を敬って呼ぶ言葉。",
+    "difficulty": 1
+  },
+  {
+    "word": "神様",
+    "reading": "かみさま",
+    "before": "神社で",
+    "after": "にお参りする。",
+    "meaning": "神を敬って呼ぶ言葉。",
+    "difficulty": 1
+  },
+  {
+    "word": "模様",
+    "reading": "もよう",
+    "before": "服に花の",
+    "after": "がある。",
+    "meaning": "物の表面にある形や柄。",
+    "difficulty": 2
+  },
+  {
+    "word": "お客様",
+    "reading": "おきゃくさま",
+    "before": "店に",
+    "after": "が来た。",
+    "meaning": "客を丁寧に呼ぶ言葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "同様",
+    "reading": "どうよう",
+    "before": "兄と",
+    "after": "に弟も参加する。",
+    "meaning": "同じようであること。",
+    "difficulty": 2
+  },
+  {
+    "word": "様々",
+    "reading": "さまざま",
+    "before": "世界には",
+    "after": "な文化がある。",
+    "meaning": "いろいろな種類がある様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "多様",
+    "reading": "たよう",
+    "before": "森には",
+    "after": "な生き物がいる。",
+    "meaning": "いろいろな種類があること。",
+    "difficulty": 3
+  },
+  {
+    "word": "様式",
+    "reading": "ようしき",
+    "before": "昔の建築",
+    "after": "を調べる。",
+    "meaning": "決まった形ややり方。",
+    "difficulty": 3
+  },
+  {
+    "word": "様相",
+    "reading": "ようそう",
+    "before": "町は以前と違う",
+    "after": "を見せた。",
+    "meaning": "物事のありさま。",
+    "difficulty": 3
+  },
+  {
+    "word": "仕事",
+    "reading": "しごと",
+    "before": "父は",
+    "after": "に出かける。",
+    "meaning": "働くことや受け持った役目。",
+    "difficulty": 1
+  },
+  {
+    "word": "仕方",
+    "reading": "しかた",
+    "before": "掃除の",
+    "after": "を教える。",
+    "meaning": "物事を行う方法。",
+    "difficulty": 1
+  },
+  {
+    "word": "仕上げ",
+    "reading": "しあげ",
+    "before": "絵の",
+    "after": "をする。",
+    "meaning": "最後に完成させる作業。",
+    "difficulty": 1
+  },
+  {
+    "word": "仕組み",
+    "reading": "しくみ",
+    "before": "時計の",
+    "after": "を調べる。",
+    "meaning": "物が動いたり働いたりする構造。",
+    "difficulty": 2
+  },
+  {
+    "word": "仕切る",
+    "reading": "しきる",
+    "before": "部屋を板で",
+    "after": "。",
+    "meaning": "場所を分ける。物事を取りまとめる意味もある。",
+    "difficulty": 2
+  },
+  {
+    "word": "仕度",
+    "reading": "したく",
+    "before": "出かける",
+    "after": "をする。",
+    "meaning": "準備すること。支度とも書く。",
+    "difficulty": 2
+  },
+  {
+    "word": "仕返し",
+    "reading": "しかえし",
+    "before": "嫌なことをされても",
+    "after": "はしない。",
+    "meaning": "されたことを相手にやり返すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "仕入れ",
+    "reading": "しいれ",
+    "before": "店では商品の",
+    "after": "を行う。",
+    "meaning": "売るための商品などを買い入れること。",
+    "difficulty": 3
+  },
+  {
+    "word": "仕える",
+    "reading": "つかえる",
+    "before": "家来が王に",
+    "after": "。",
+    "meaning": "目上の人のために働く。",
+    "difficulty": 3
+  },
+  {
+    "word": "仕立てる",
+    "reading": "したてる",
+    "before": "布から服を",
+    "after": "。",
+    "meaning": "材料を使って作り上げる。",
+    "difficulty": 3
+  },
+  {
+    "word": "練習",
+    "reading": "れんしゅう",
+    "before": "毎日ピアノの",
+    "after": "をする。",
+    "meaning": "上手になるために繰り返すこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "練る",
+    "reading": "ねる",
+    "before": "小麦粉と水を混ぜて",
+    "after": "。",
+    "meaning": "材料をこねる。考えを深める意味もある。",
+    "difficulty": 1
+  },
+  {
+    "word": "練り消し",
+    "reading": "ねりけし",
+    "before": "絵を描くときに",
+    "after": "を使う。",
+    "meaning": "こねて形を変えられる消しゴム。",
+    "difficulty": 1
+  },
+  {
+    "word": "練り物",
+    "reading": "ねりもの",
+    "before": "おでんに",
+    "after": "を入れる。",
+    "meaning": "魚のすり身などを練って作る食品。",
+    "difficulty": 2
+  },
+  {
+    "word": "訓練",
+    "reading": "くんれん",
+    "before": "避難の",
+    "after": "をする。",
+    "meaning": "必要な力を身につけるための練習。",
+    "difficulty": 2
+  },
+  {
+    "word": "練乳",
+    "reading": "れんにゅう",
+    "before": "いちごに",
+    "after": "をかける。",
+    "meaning": "牛乳などを濃くしたもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "練り直す",
+    "reading": "ねりなおす",
+    "before": "計画をもう一度",
+    "after": "。",
+    "meaning": "考えや材料を改めて練る。",
+    "difficulty": 2
+  },
+  {
+    "word": "熟練",
+    "reading": "じゅくれん",
+    "before": "職人の",
+    "after": "した技を見る。",
+    "meaning": "経験を重ねて上手になること。",
+    "difficulty": 3
+  },
+  {
+    "word": "洗練",
+    "reading": "せんれん",
+    "before": "使いやすく",
+    "after": "された道具だ。",
+    "meaning": "余分なものがなくなり、よりよく整うこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "習う",
+    "reading": "ならう",
+    "before": "先生にピアノを",
+    "after": "。",
+    "meaning": "教えてもらって覚える。",
+    "difficulty": 1
+  },
+  {
+    "word": "習い事",
+    "reading": "ならいごと",
+    "before": "放課後に",
+    "after": "へ行く。",
+    "meaning": "学校以外で教わること。",
+    "difficulty": 1
+  },
+  {
+    "word": "学習",
+    "reading": "がくしゅう",
+    "before": "漢字の",
+    "after": "をする。",
+    "meaning": "学んで知識や力を身につけること。",
+    "difficulty": 1
+  },
+  {
+    "word": "予習",
+    "reading": "よしゅう",
+    "before": "明日の授業の",
+    "after": "をする。",
+    "meaning": "先に学んでおくこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "before": "今日の授業を",
+    "after": "する。",
+    "meaning": "学んだことをもう一度確かめること。",
+    "difficulty": 2
+  },
+  {
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "before": "早起きを",
+    "after": "にする。",
+    "meaning": "繰り返して身についた行動。",
+    "difficulty": 2
+  },
+  {
+    "word": "実習",
+    "reading": "じっしゅう",
+    "before": "調理の",
+    "after": "をする。",
+    "meaning": "実際に作業して学ぶこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "習得",
+    "reading": "しゅうとく",
+    "before": "新しい技術を",
+    "after": "する。",
+    "meaning": "学んで身につけること。",
+    "difficulty": 3
+  },
+  {
+    "word": "風習",
+    "reading": "ふうしゅう",
+    "before": "地域の",
+    "after": "を調べる。",
+    "meaning": "昔から地域などに伝わる習わし。",
+    "difficulty": 3
+  },
+  {
+    "word": "習わし",
+    "reading": "ならわし",
+    "before": "正月の",
+    "after": "を知る。",
+    "meaning": "昔から続いているやり方。",
+    "difficulty": 3
+  },
+  {
+    "word": "九州",
+    "reading": "きゅうしゅう",
+    "before": "夏休みに",
+    "after": "へ行く。",
+    "meaning": "日本の南西部にある大きな島やその地域。",
+    "difficulty": 1
+  },
+  {
+    "word": "本州",
+    "reading": "ほんしゅう",
+    "before": "日本で一番大きな島は",
+    "after": "だ。",
+    "meaning": "日本列島の中心となる島。",
+    "difficulty": 1
+  },
+  {
+    "word": "州",
+    "reading": "しゅう",
+    "before": "アメリカには五十の",
+    "after": "がある。",
+    "meaning": "国などを分けた地域の単位。",
+    "difficulty": 1
+  },
+  {
+    "word": "中州",
+    "reading": "なかす",
+    "before": "川の",
+    "after": "に鳥が集まる。",
+    "meaning": "川の中に土砂がたまってできた陸地。中洲とも書く。",
+    "difficulty": 2
+  },
+  {
+    "word": "欧州",
+    "reading": "おうしゅう",
+    "before": "ニュースで",
+    "after": "の国々を紹介する。",
+    "meaning": "ヨーロッパのこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "州都",
+    "reading": "しゅうと",
+    "before": "その",
+    "after": "に役所が集まる。",
+    "meaning": "州の政治の中心となる都市。",
+    "difficulty": 2
+  },
+  {
+    "word": "豪州",
+    "reading": "ごうしゅう",
+    "before": "日本から",
+    "after": "へ旅行する。",
+    "meaning": "オーストラリアのこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "中央",
+    "reading": "ちゅうおう",
+    "before": "部屋の",
+    "after": "に机を置く。",
+    "meaning": "真ん中。",
+    "difficulty": 1
+  },
+  {
+    "word": "中央線",
+    "reading": "ちゅうおうせん",
+    "before": "道路の",
+    "after": "を越えない。",
+    "meaning": "真ん中を示す線。鉄道路線の名前にも使う。",
+    "difficulty": 1
+  },
+  {
+    "word": "中央部",
+    "reading": "ちゅうおうぶ",
+    "before": "島の",
+    "after": "に山がある。",
+    "meaning": "真ん中に近い部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "中央政府",
+    "reading": "ちゅうおうせいふ",
+    "before": "国の",
+    "after": "が方針を決める。",
+    "meaning": "国全体を治める政府。",
+    "difficulty": 2
+  },
+  {
+    "word": "震央",
+    "reading": "しんおう",
+    "before": "地震の",
+    "after": "を地図で確認する。",
+    "meaning": "地震が始まった地下の場所の真上にある地表の点。",
+    "difficulty": 2
+  },
+  {
+    "word": "横",
+    "reading": "よこ",
+    "before": "机の",
+    "after": "に立つ。",
+    "meaning": "左右の方向や隣の場所。",
+    "difficulty": 1
+  },
+  {
+    "word": "横向き",
+    "reading": "よこむき",
+    "before": "写真を",
+    "after": "に置く。",
+    "meaning": "横を向いている状態。",
+    "difficulty": 1
+  },
+  {
+    "word": "横顔",
+    "reading": "よこがお",
+    "before": "友だちの",
+    "after": "を描く。",
+    "meaning": "横から見た顔。",
+    "difficulty": 1
+  },
+  {
+    "word": "横断",
+    "reading": "おうだん",
+    "before": "道路を",
+    "after": "する。",
+    "meaning": "横に渡ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "横書き",
+    "reading": "よこがき",
+    "before": "ノートに",
+    "after": "で文章を書く。",
+    "meaning": "文字を横に並べて書くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "横長",
+    "reading": "よこなが",
+    "before": "窓は",
+    "after": "の形だ。",
+    "meaning": "横のほうが縦より長いこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "横切る",
+    "reading": "よこぎる",
+    "before": "猫が道を",
+    "after": "。",
+    "meaning": "横に通り過ぎる。",
+    "difficulty": 2
+  },
+  {
+    "word": "横転",
+    "reading": "おうてん",
+    "before": "強風で車が",
+    "after": "した。",
+    "meaning": "横に倒れたり転がったりすること。",
+    "difficulty": 3
+  },
+  {
+    "word": "横領",
+    "reading": "おうりょう",
+    "before": "会社のお金を",
+    "after": "する事件が起きた。",
+    "meaning": "預かっている他人の物やお金を自分のものにすること。",
+    "difficulty": 3
+  },
+  {
+    "word": "横暴",
+    "reading": "おうぼう",
+    "before": "王の",
+    "after": "なふるまいに人々が困る。",
+    "meaning": "力を使って勝手なことをする様子。",
+    "difficulty": 3
+  },
+  {
+    "word": "倍",
+    "reading": "ばい",
+    "before": "量を二",
+    "after": "にする。",
+    "meaning": "ある数を何回分か集めた大きさ。",
+    "difficulty": 1
+  },
+  {
+    "word": "二倍",
+    "reading": "にばい",
+    "before": "長さを",
+    "after": "にする。",
+    "meaning": "元の量の二つ分。",
+    "difficulty": 1
+  },
+  {
+    "word": "倍数",
+    "reading": "ばいすう",
+    "before": "三の",
+    "after": "を探す。",
+    "meaning": "ある整数に整数をかけてできる数。",
+    "difficulty": 1
+  },
+  {
+    "word": "倍率",
+    "reading": "ばいりつ",
+    "before": "虫めがねの",
+    "after": "を調べる。",
+    "meaning": "元の大きさなどに対して何倍かを示す数。",
+    "difficulty": 2
+  },
+  {
+    "word": "倍増",
+    "reading": "ばいぞう",
+    "before": "参加者が",
+    "after": "した。",
+    "meaning": "およそ二倍に増えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "倍返し",
+    "reading": "ばいがえし",
+    "before": "借りた分を",
+    "after": "する。",
+    "meaning": "受け取った量の二倍を返すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "倍速",
+    "reading": "ばいそく",
+    "before": "動画を二",
+    "after": "で見る。",
+    "meaning": "元の速さを何倍かにした速さ。",
+    "difficulty": 2
+  },
+  {
+    "word": "公倍数",
+    "reading": "こうばいすう",
+    "before": "二と三の",
+    "after": "を求める。",
+    "meaning": "二つ以上の整数に共通する倍数。",
+    "difficulty": 3
+  },
+  {
+    "word": "倍音",
+    "reading": "ばいおん",
+    "before": "楽器の音には",
+    "after": "が含まれる。",
+    "meaning": "基本となる音の周波数の整数倍の音。",
+    "difficulty": 3
+  },
+  {
+    "word": "倍加",
+    "reading": "ばいか",
+    "before": "仕事が増えて負担が",
+    "after": "した。",
+    "meaning": "二倍になること。また、大きく増えること。",
+    "difficulty": 3
+  },
+  {
+    "word": "力士",
+    "reading": "りきし",
+    "before": "強い",
+    "after": "になる。",
+    "meaning": "すもうをとる人。",
+    "difficulty": 2
+  },
+  {
+    "word": "体力",
+    "reading": "たいりょく",
+    "before": "毎日走って",
+    "after": "をつける。",
+    "meaning": "体を動かすための力。",
+    "difficulty": 2
+  },
+  {
+    "word": "協力",
+    "reading": "きょうりょく",
+    "before": "友だちと",
+    "after": "する。",
+    "meaning": "みんなで力を合わせること。",
+    "difficulty": 2
+  },
+  {
+    "word": "運動",
+    "reading": "うんどう",
+    "before": "毎日",
+    "after": "をする。",
+    "meaning": "体を動かすこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "運転",
+    "reading": "うんてん",
+    "before": "車を",
+    "after": "する。",
+    "meaning": "車などを動かすこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "運命",
+    "reading": "うんめい",
+    "before": "",
+    "after": "を変える。",
+    "meaning": "人の力では変えにくい、物事のめぐり合わせ。",
+    "difficulty": 2
+  },
+  {
+    "word": "図書館",
+    "reading": "としょかん",
+    "before": "本を借りに",
+    "after": "へ行く。",
+    "meaning": "本を読んだり借りたりする施設。",
+    "difficulty": 1
+  },
+  {
+    "word": "映画館",
+    "reading": "えいがかん",
+    "before": "友だちと",
+    "after": "へ行く。",
+    "meaning": "映画を見る施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "旅館",
+    "reading": "りょかん",
+    "before": "温泉の",
+    "after": "に泊まる。",
+    "meaning": "和風の宿泊施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "博物館",
+    "reading": "はくぶつかん",
+    "before": "恐竜の骨を",
+    "after": "で見る。",
+    "meaning": "資料を集めて展示する施設。",
+    "difficulty": 3
+  },
+  {
+    "word": "会館",
+    "reading": "かいかん",
+    "before": "町の",
+    "after": "で集まる。",
+    "meaning": "集会などに使う建物。",
+    "difficulty": 3
+  },
+  {
+    "word": "食事",
+    "reading": "しょくじ",
+    "before": "家族で",
+    "after": "をする。",
+    "meaning": "ご飯を食べること。",
+    "difficulty": 2
+  },
+  {
+    "word": "事件",
+    "reading": "じけん",
+    "before": "町で",
+    "after": "が起きる。",
+    "meaning": "問題となる出来事。",
+    "difficulty": 2
+  },
+  {
+    "word": "事故",
+    "reading": "じこ",
+    "before": "交通",
+    "after": "を防ぐ。",
+    "meaning": "思いがけない悪い出来事。",
+    "difficulty": 3
+  },
+  {
+    "word": "事情",
+    "reading": "じじょう",
+    "before": "くわしい",
+    "after": "を聞く。",
+    "meaning": "物事の背景や理由。",
+    "difficulty": 3
+  },
+  {
+    "word": "事実",
+    "reading": "じじつ",
+    "before": "本当の",
+    "after": "を調べる。",
+    "meaning": "実際にあったこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "番号",
+    "reading": "ばんごう",
+    "before": "自分の",
+    "after": "を覚える。",
+    "meaning": "順番や区別を示す数字。",
+    "difficulty": 1
+  },
+  {
+    "word": "信号",
+    "reading": "しんごう",
+    "before": "青い",
+    "after": "を確認する。",
+    "meaning": "交通などの合図。",
+    "difficulty": 2
+  },
+  {
+    "word": "記号",
+    "reading": "きごう",
+    "before": "地図の",
+    "after": "を読む。",
+    "meaning": "意味を表すしるし。",
+    "difficulty": 2
+  },
+  {
+    "word": "号令",
+    "reading": "ごうれい",
+    "before": "先生の",
+    "after": "で立つ。",
+    "meaning": "みんなに動作を命じる声。",
+    "difficulty": 3
+  },
+  {
+    "word": "年号",
+    "reading": "ねんごう",
+    "before": "昔の",
+    "after": "を調べる。",
+    "meaning": "年につけられた名前。",
+    "difficulty": 3
+  },
+  {
+    "word": "使う",
+    "reading": "つかう",
+    "before": "はさみを",
+    "after": "。",
+    "meaning": "道具などを役立てる。",
+    "difficulty": 1
+  },
+  {
+    "word": "お使い",
+    "reading": "おつかい",
+    "before": "母の代わりに",
+    "after": "に行く。",
+    "meaning": "頼まれた買い物など。",
+    "difficulty": 2
+  },
+  {
+    "word": "使用",
+    "reading": "しよう",
+    "before": "道具の",
+    "after": "を許可する。",
+    "meaning": "使うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "使者",
+    "reading": "ししゃ",
+    "before": "王が",
+    "after": "を送る。",
+    "meaning": "伝言などを届ける人。",
+    "difficulty": 3
+  },
+  {
+    "word": "使命",
+    "reading": "しめい",
+    "before": "大切な",
+    "after": "を果たす。",
+    "meaning": "果たすべき役目。",
+    "difficulty": 3
+  },
+  {
+    "word": "意味",
+    "reading": "いみ",
+    "before": "言葉の",
+    "after": "を調べる。",
+    "meaning": "言葉が表す内容。",
+    "difficulty": 1
+  },
+  {
+    "word": "注意",
+    "reading": "ちゅうい",
+    "before": "車に",
+    "after": "する。",
+    "meaning": "気をつけること。",
+    "difficulty": 2
+  },
+  {
+    "word": "意見",
+    "reading": "いけん",
+    "before": "自分の",
+    "after": "を話す。",
+    "meaning": "自分の考え。",
+    "difficulty": 2
+  },
+  {
+    "word": "意外",
+    "reading": "いがい",
+    "before": "それは",
+    "after": "な結果だった。",
+    "meaning": "予想と違うこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "意識",
+    "reading": "いしき",
+    "before": "姿勢を",
+    "after": "する。",
+    "meaning": "気づいて心に留めること。",
+    "difficulty": 3
+  },
+  {
+    "word": "意図",
+    "reading": "いと",
+    "before": "作者の",
+    "after": "を考える。",
+    "meaning": "何かをしようとする考え。",
+    "difficulty": 3
+  },
+  {
+    "word": "味",
+    "reading": "あじ",
+    "before": "スープの",
+    "after": "を確かめる。",
+    "meaning": "食べ物などの舌で感じる性質。",
+    "difficulty": 1
+  },
+  {
+    "word": "味わう",
+    "reading": "あじわう",
+    "before": "料理をゆっくり",
+    "after": "。",
+    "meaning": "味や良さを感じる。",
+    "difficulty": 2
+  },
+  {
+    "word": "味方",
+    "reading": "みかた",
+    "before": "友だちの",
+    "after": "になる。",
+    "meaning": "力を貸す側の人。",
+    "difficulty": 2
+  },
+  {
+    "word": "味見",
+    "reading": "あじみ",
+    "before": "料理の",
+    "after": "をする。",
+    "meaning": "少し食べて味を確かめること。",
+    "difficulty": 3
+  },
+  {
+    "word": "趣味",
+    "reading": "しゅみ",
+    "before": "読書が",
+    "after": "だ。",
+    "meaning": "楽しみとしてすること。",
+    "difficulty": 3
+  },
+  {
+    "word": "風味",
+    "reading": "ふうみ",
+    "before": "バターの",
+    "after": "がある。",
+    "meaning": "食べ物の味や香り。",
+    "difficulty": 3
+  },
+  {
+    "word": "漢字",
+    "reading": "かんじ",
+    "before": "新しい",
+    "after": "を覚える。",
+    "meaning": "中国から伝わった文字。",
+    "difficulty": 1
+  },
+  {
+    "word": "漢文",
+    "reading": "かんぶん",
+    "before": "昔の",
+    "after": "を読む。",
+    "meaning": "昔の中国の文章など。",
+    "difficulty": 2
+  },
+  {
+    "word": "漢方",
+    "reading": "かんぽう",
+    "before": "医師に",
+    "after": "の薬を相談する。",
+    "meaning": "中国に由来する伝統医学。",
+    "difficulty": 2
+  },
+  {
+    "word": "漢語",
+    "reading": "かんご",
+    "before": "日本語の",
+    "after": "を調べる。",
+    "meaning": "主に音読みでできた言葉。",
+    "difficulty": 3
+  },
+  {
+    "word": "漢数字",
+    "reading": "かんすうじ",
+    "before": "三は",
+    "after": "だ。",
+    "meaning": "漢字で表す数字。",
+    "difficulty": 3
+  },
+  {
+    "word": "表",
+    "reading": "おもて",
+    "before": "紙の",
+    "after": "に名前を書く。",
+    "meaning": "物の前や外側。",
+    "difficulty": 1
+  },
+  {
+    "word": "表す",
+    "reading": "あらわす",
+    "before": "気持ちを絵で",
+    "after": "。",
+    "meaning": "形や言葉で示す。",
+    "difficulty": 2
+  },
+  {
+    "word": "発表",
+    "reading": "はっぴょう",
+    "before": "調べたことを",
+    "after": "する。",
+    "meaning": "みんなに知らせること。",
+    "difficulty": 2
+  },
+  {
+    "word": "代表",
+    "reading": "だいひょう",
+    "before": "クラスの",
+    "after": "になる。",
+    "meaning": "集団を代わりに表す人。",
+    "difficulty": 3
+  },
+  {
+    "word": "表情",
+    "reading": "ひょうじょう",
+    "before": "顔の",
+    "after": "が変わる。",
+    "meaning": "顔に現れる気持ち。",
+    "difficulty": 3
+  },
+  {
+    "word": "調べる",
+    "reading": "しらべる",
+    "before": "虫の名前を",
+    "after": "。",
+    "meaning": "よく見たり探したりして知る。",
+    "difficulty": 1
+  },
+  {
+    "word": "調子",
+    "reading": "ちょうし",
+    "before": "体の",
+    "after": "がよい。",
+    "meaning": "物事の具合。",
+    "difficulty": 2
+  },
+  {
+    "word": "調理",
+    "reading": "ちょうり",
+    "before": "野菜を",
+    "after": "する。",
+    "meaning": "食べ物を料理すること。",
+    "difficulty": 2
+  },
+  {
+    "word": "調査",
+    "reading": "ちょうさ",
+    "before": "川の水を",
+    "after": "する。",
+    "meaning": "詳しく調べること。",
+    "difficulty": 3
+  },
+  {
+    "word": "調整",
+    "reading": "ちょうせい",
+    "before": "音の大きさを",
+    "after": "する。",
+    "meaning": "ちょうどよく整えること。",
+    "difficulty": 3
+  },
+  {
+    "word": "強調",
+    "reading": "きょうちょう",
+    "before": "大事な点を",
+    "after": "する。",
+    "meaning": "特に目立たせること。",
+    "difficulty": 3
+  },
+  {
+    "word": "柱",
+    "reading": "はしら",
+    "before": "家の",
+    "after": "を立てる。",
+    "meaning": "建物などを支える棒。",
+    "difficulty": 1
+  },
+  {
+    "word": "電柱",
+    "reading": "でんちゅう",
+    "before": "道に",
+    "after": "が立つ。",
+    "meaning": "電線を支える柱。",
+    "difficulty": 2
+  },
+  {
+    "word": "氷柱",
+    "reading": "つらら",
+    "before": "屋根から",
+    "after": "が下がる。",
+    "meaning": "水が凍ってできた細長い氷。ひょうちゅうとも読む。",
+    "difficulty": 2
+  },
+  {
+    "word": "大黒柱",
+    "reading": "だいこくばしら",
+    "before": "家の",
+    "after": "を支えにする。",
+    "meaning": "家の中心となる太い柱。",
+    "difficulty": 3
+  },
+  {
+    "word": "支柱",
+    "reading": "しちゅう",
+    "before": "苗に",
+    "after": "を立てる。",
+    "meaning": "物を支える柱。",
+    "difficulty": 3
+  },
+  {
+    "word": "場所",
+    "reading": "ばしょ",
+    "before": "集合する",
+    "after": "を決める。",
+    "meaning": "ある物事があるところ。",
+    "difficulty": 1
+  },
+  {
+    "word": "台所",
+    "reading": "だいどころ",
+    "before": "母が",
+    "after": "で料理する。",
+    "meaning": "料理をする場所。",
+    "difficulty": 2
+  },
+  {
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "before": "手紙に",
+    "after": "を書く。",
+    "meaning": "住んでいる場所。",
+    "difficulty": 2
+  },
+  {
+    "word": "近所",
+    "reading": "きんじょ",
+    "before": "家の",
+    "after": "を散歩する。",
+    "meaning": "近くの場所。",
+    "difficulty": 3
+  },
+  {
+    "word": "長所",
+    "reading": "ちょうしょ",
+    "before": "友だちの",
+    "after": "を見つける。",
+    "meaning": "優れているところ。",
+    "difficulty": 3
+  },
+  {
+    "word": "所在",
+    "reading": "しょざい",
+    "before": "資料の",
+    "after": "を確かめる。",
+    "meaning": "物や人がいる場所。",
+    "difficulty": 3
+  },
+  {
+    "word": "取る",
+    "reading": "とる",
+    "before": "棚から本を",
+    "after": "。",
+    "meaning": "手に入れる。",
+    "difficulty": 1
+  },
+  {
+    "word": "取り出す",
+    "reading": "とりだす",
+    "before": "箱から物を",
+    "after": "。",
+    "meaning": "中の物を外へ出す。",
+    "difficulty": 2
+  },
+  {
+    "word": "受取",
+    "reading": "うけとり",
+    "before": "荷物の",
+    "after": "を確認する。",
+    "meaning": "渡された物を受けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "取得",
+    "reading": "しゅとく",
+    "before": "資格を",
+    "after": "する。",
+    "meaning": "手に入れること。",
+    "difficulty": 3
+  },
+  {
+    "word": "取材",
+    "reading": "しゅざい",
+    "before": "記者が",
+    "after": "する。",
+    "meaning": "記事の材料を集めること。",
+    "difficulty": 3
+  },
+  {
+    "word": "取り組む",
+    "reading": "とりくむ",
+    "before": "難しい問題に",
+    "after": "。",
+    "meaning": "真剣に向き合う。",
+    "difficulty": 3
+  },
+  {
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "before": "手紙を出しに",
+    "after": "へ行く。",
+    "meaning": "郵便を扱う施設。",
+    "difficulty": 1
+  },
+  {
+    "word": "薬局",
+    "reading": "やっきょく",
+    "before": "薬を",
+    "after": "で買う。",
+    "meaning": "薬を扱う店。",
+    "difficulty": 2
+  },
+  {
+    "word": "放送局",
+    "reading": "ほうそうきょく",
+    "before": "番組を",
+    "after": "が作る。",
+    "meaning": "テレビやラジオを放送する組織。",
+    "difficulty": 2
+  },
+  {
+    "word": "結局",
+    "reading": "けっきょく",
+    "before": "迷ったが",
+    "after": "家に帰った。",
+    "meaning": "最後には。",
+    "difficulty": 3
+  },
+  {
+    "word": "心配",
+    "reading": "しんぱい",
+    "before": "友だちを",
+    "after": "する。",
+    "meaning": "気にかけること。",
+    "difficulty": 1
+  },
+  {
+    "word": "配る",
+    "reading": "くばる",
+    "before": "プリントを",
+    "after": "。",
+    "meaning": "みんなに分けて渡す。",
+    "difficulty": 2
+  },
+  {
+    "word": "配達",
+    "reading": "はいたつ",
+    "before": "荷物を",
+    "after": "する。",
+    "meaning": "品物を届けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "配線",
+    "reading": "はいせん",
+    "before": "電気の",
+    "after": "を調べる。",
+    "meaning": "電線をつなぎ配置すること。",
+    "difficulty": 3
+  },
+  {
+    "word": "配分",
+    "reading": "はいぶん",
+    "before": "時間の",
+    "after": "を考える。",
+    "meaning": "分けて割り当てること。",
+    "difficulty": 3
+  },
+  {
+    "word": "配慮",
+    "reading": "はいりょ",
+    "before": "周りの人に",
+    "after": "する。",
+    "meaning": "気を配ること。",
+    "difficulty": 3
+  },
+  {
+    "word": "住む",
+    "reading": "すむ",
+    "before": "町に",
+    "after": "。",
+    "meaning": "生活する場所とする。",
+    "difficulty": 1
+  },
+  {
+    "word": "住人",
+    "reading": "じゅうにん",
+    "before": "島の",
+    "after": "に会う。",
+    "meaning": "そこに住む人。",
+    "difficulty": 2
+  },
+  {
+    "word": "住宅",
+    "reading": "じゅうたく",
+    "before": "新しい",
+    "after": "を建てる。",
+    "meaning": "人が住む建物。",
+    "difficulty": 2
+  },
+  {
+    "word": "住民",
+    "reading": "じゅうみん",
+    "before": "町の",
+    "after": "が集まる。",
+    "meaning": "地域に住む人々。",
+    "difficulty": 3
+  },
+  {
+    "word": "移住",
+    "reading": "いじゅう",
+    "before": "別の国に",
+    "after": "する。",
+    "meaning": "住む場所を移すこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "身",
+    "reading": "み",
+    "before": "危険から",
+    "after": "を守る。",
+    "meaning": "自分の体。",
+    "difficulty": 1
+  },
+  {
+    "word": "身長",
+    "reading": "しんちょう",
+    "before": "毎年",
+    "after": "を測る。",
+    "meaning": "立ったときの体の高さ。",
+    "difficulty": 2
+  },
+  {
+    "word": "中身",
+    "reading": "なかみ",
+    "before": "箱の",
+    "after": "を見る。",
+    "meaning": "中に入っている物。",
+    "difficulty": 2
+  },
+  {
+    "word": "身近",
+    "reading": "みぢか",
+    "before": "自然を",
+    "after": "に感じる。",
+    "meaning": "近くにあって親しみやすい。",
+    "difficulty": 3
+  },
+  {
+    "word": "身体",
+    "reading": "しんたい",
+    "before": "運動で",
+    "after": "を鍛える。",
+    "meaning": "人の体。からだとも読む。",
+    "difficulty": 3
+  },
+  {
+    "word": "身分",
+    "reading": "みぶん",
+    "before": "自分の",
+    "after": "を証明する。",
+    "meaning": "社会での立場。",
+    "difficulty": 3
+  },
+  {
+    "word": "育つ",
+    "reading": "そだつ",
+    "before": "苗が大きく",
+    "after": "。",
+    "meaning": "成長する。",
+    "difficulty": 1
+  },
+  {
+    "word": "育てる",
+    "reading": "そだてる",
+    "before": "花を",
+    "after": "。",
+    "meaning": "成長するよう世話をする。",
+    "difficulty": 2
+  },
+  {
+    "word": "体育",
+    "reading": "たいいく",
+    "before": "今日は",
+    "after": "の授業がある。",
+    "meaning": "体を鍛える教育。",
+    "difficulty": 2
+  },
+  {
+    "word": "教育",
+    "reading": "きょういく",
+    "before": "子どもの",
+    "after": "を考える。",
+    "meaning": "知識や力を育てること。",
+    "difficulty": 3
+  },
+  {
+    "word": "育児",
+    "reading": "いくじ",
+    "before": "家族で",
+    "after": "をする。",
+    "meaning": "子どもを育てること。",
+    "difficulty": 3
+  },
+  {
+    "word": "飼育",
+    "reading": "しいく",
+    "before": "動物を",
+    "after": "する。",
+    "meaning": "動物を飼い育てること。",
+    "difficulty": 3
+  },
+  {
+    "word": "守る",
+    "reading": "まもる",
+    "before": "約束を",
+    "after": "。",
+    "meaning": "決まりを破らないようにする。",
+    "difficulty": 1
+  },
+  {
+    "word": "留守",
+    "reading": "るす",
+    "before": "家を",
+    "after": "にする。",
+    "meaning": "家にいないこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "お守り",
+    "reading": "おまもり",
+    "before": "神社で",
+    "after": "を買う。",
+    "meaning": "身を守るとされる品。",
+    "difficulty": 2
+  },
+  {
+    "word": "守備",
+    "reading": "しゅび",
+    "before": "野球で",
+    "after": "につく。",
+    "meaning": "相手の攻撃を防ぐこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "見守る",
+    "reading": "みまもる",
+    "before": "子どもを",
+    "after": "。",
+    "meaning": "注意して様子を見る。",
+    "difficulty": 3
+  },
+  {
+    "word": "保守",
+    "reading": "ほしゅ",
+    "before": "機械の",
+    "after": "を行う。",
+    "meaning": "良い状態を保つこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "決める",
+    "reading": "きめる",
+    "before": "行き先を",
+    "after": "。",
+    "meaning": "選んではっきりさせる。",
+    "difficulty": 1
+  },
+  {
+    "word": "決まり",
+    "reading": "きまり",
+    "before": "学校の",
+    "after": "を守る。",
+    "meaning": "守るべき約束。",
+    "difficulty": 2
+  },
+  {
+    "word": "決定",
+    "reading": "けってい",
+    "before": "日程を",
+    "after": "する。",
+    "meaning": "はっきり決めること。",
+    "difficulty": 2
+  },
+  {
+    "word": "解決",
+    "reading": "かいけつ",
+    "before": "問題を",
+    "after": "する。",
+    "meaning": "問題を片づけること。",
+    "difficulty": 3
+  },
+  {
+    "word": "決心",
+    "reading": "けっしん",
+    "before": "挑戦することを",
+    "after": "する。",
+    "meaning": "心を決めること。",
+    "difficulty": 3
+  },
+  {
+    "word": "決勝",
+    "reading": "けっしょう",
+    "before": "大会の",
+    "after": "に進む。",
+    "meaning": "優勝を決める試合。",
+    "difficulty": 3
+  },
+  {
+    "word": "動く",
+    "reading": "うごく",
+    "before": "車が",
+    "after": "。",
+    "meaning": "位置や状態が変わる。",
+    "difficulty": 1
+  },
+  {
+    "word": "自動",
+    "reading": "じどう",
+    "before": "ドアが",
+    "after": "で開く。",
+    "meaning": "人が操作しなくても動くこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "活動",
+    "reading": "かつどう",
+    "before": "地域で",
+    "after": "する。",
+    "meaning": "目的を持って動くこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "変動",
+    "reading": "へんどう",
+    "before": "気温が",
+    "after": "する。",
+    "meaning": "変わり動くこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "持つ",
+    "reading": "もつ",
+    "before": "かばんを",
+    "after": "。",
+    "meaning": "手に取る。",
+    "difficulty": 1
+  },
+  {
+    "word": "持ち物",
+    "reading": "もちもの",
+    "before": "明日の",
+    "after": "を確認する。",
+    "meaning": "持って行く物。",
+    "difficulty": 2
+  },
+  {
+    "word": "気持ち",
+    "reading": "きもち",
+    "before": "相手の",
+    "after": "を考える。",
+    "meaning": "心の状態。",
+    "difficulty": 2
+  },
+  {
+    "word": "持続",
+    "reading": "じぞく",
+    "before": "効果が",
+    "after": "する。",
+    "meaning": "続いて保たれること。",
+    "difficulty": 3
+  },
+  {
+    "word": "保持",
+    "reading": "ほじ",
+    "before": "温度を",
+    "after": "する。",
+    "meaning": "その状態を保つこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "問い",
+    "reading": "とい",
+    "before": "先生の",
+    "after": "に答える。",
+    "meaning": "質問。",
+    "difficulty": 1
+  },
+  {
+    "word": "問題",
+    "reading": "もんだい",
+    "before": "算数の",
+    "after": "を解く。",
+    "meaning": "答えを求める課題。",
+    "difficulty": 2
+  },
+  {
+    "word": "質問",
+    "reading": "しつもん",
+    "before": "先生に",
+    "after": "する。",
+    "meaning": "分からないことを聞くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "訪問",
+    "reading": "ほうもん",
+    "before": "友人の家を",
+    "after": "する。",
+    "meaning": "人や場所を訪れること。",
+    "difficulty": 3
+  },
+  {
+    "word": "疑問",
+    "reading": "ぎもん",
+    "before": "説明に",
+    "after": "を持つ。",
+    "meaning": "不思議に思うこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "問う",
+    "reading": "とう",
+    "before": "理由を",
+    "after": "。",
+    "meaning": "尋ねる。",
+    "difficulty": 3
+  },
+  {
+    "word": "題名",
+    "reading": "だいめい",
+    "before": "本の",
+    "after": "を書く。",
+    "meaning": "作品の名前。",
+    "difficulty": 1
+  },
+  {
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "before": "家で",
+    "after": "をする。",
+    "meaning": "家などで行う学習課題。",
+    "difficulty": 2
+  },
+  {
+    "word": "話題",
+    "reading": "わだい",
+    "before": "新しい",
+    "after": "が出る。",
+    "meaning": "話の中心となる事柄。",
+    "difficulty": 2
+  },
+  {
+    "word": "課題",
+    "reading": "かだい",
+    "before": "難しい",
+    "after": "に挑む。",
+    "meaning": "取り組むべき問題。",
+    "difficulty": 3
+  },
+  {
+    "word": "題材",
+    "reading": "だいざい",
+    "before": "作文の",
+    "after": "を探す。",
+    "meaning": "作品の材料となる事柄。",
+    "difficulty": 3
+  },
+  {
+    "word": "部屋",
+    "reading": "へや",
+    "before": "自分の",
+    "after": "を片づける。",
+    "meaning": "建物の区切られた空間。",
+    "difficulty": 1
+  },
+  {
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "before": "お菓子を",
+    "after": "食べる。",
+    "meaning": "すべて。",
+    "difficulty": 2
+  },
+  {
+    "word": "部分",
+    "reading": "ぶぶん",
+    "before": "壊れた",
+    "after": "を直す。",
+    "meaning": "全体の一部。",
+    "difficulty": 2
+  },
+  {
+    "word": "部品",
+    "reading": "ぶひん",
+    "before": "機械の",
+    "after": "を交換する。",
+    "meaning": "物を組み立てる一つ一つの品。",
+    "difficulty": 3
+  },
+  {
+    "word": "内部",
+    "reading": "ないぶ",
+    "before": "箱の",
+    "after": "を調べる。",
+    "meaning": "内側。",
+    "difficulty": 3
+  },
+  {
+    "word": "部門",
+    "reading": "ぶもん",
+    "before": "研究の",
+    "after": "を担当する。",
+    "meaning": "仕事などの区分。",
+    "difficulty": 3
+  },
+  {
+    "word": "筆",
+    "reading": "ふで",
+    "before": "墨をつけた",
+    "after": "で書く。",
+    "meaning": "毛などで文字を書く道具。",
+    "difficulty": 1
+  },
+  {
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "before": "ノートに",
+    "after": "で書く。",
+    "meaning": "芯で字を書く道具。",
+    "difficulty": 2
+  },
+  {
+    "word": "筆箱",
+    "reading": "ふでばこ",
+    "before": "机に",
+    "after": "を置く。",
+    "meaning": "筆記用具を入れる箱。",
+    "difficulty": 2
+  },
+  {
+    "word": "筆記",
+    "reading": "ひっき",
+    "before": "説明を",
+    "after": "する。",
+    "meaning": "文字に書き記すこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "筆者",
+    "reading": "ひっしゃ",
+    "before": "文章の",
+    "after": "を調べる。",
+    "meaning": "文章を書いた人。",
+    "difficulty": 3
+  },
+  {
+    "word": "執筆",
+    "reading": "しっぴつ",
+    "before": "本を",
+    "after": "する。",
+    "meaning": "文章を書くこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "医者",
+    "reading": "いしゃ",
+    "before": "病気を",
+    "after": "に診てもらう。",
+    "meaning": "病気を診る人。",
+    "difficulty": 1
+  },
+  {
+    "word": "学者",
+    "reading": "がくしゃ",
+    "before": "昆虫を研究する",
+    "after": "に会う。",
+    "meaning": "学問を研究する人。",
+    "difficulty": 2
+  },
+  {
+    "word": "作者",
+    "reading": "さくしゃ",
+    "before": "物語の",
+    "after": "を調べる。",
+    "meaning": "作品を作った人。",
+    "difficulty": 2
+  },
+  {
+    "word": "読者",
+    "reading": "どくしゃ",
+    "before": "本の",
+    "after": "から手紙が届く。",
+    "meaning": "本などを読む人。",
+    "difficulty": 3
+  },
+  {
+    "word": "記者",
+    "reading": "きしゃ",
+    "before": "新聞の",
+    "after": "が来る。",
+    "meaning": "記事を書く人。",
+    "difficulty": 3
+  },
+  {
+    "word": "若者",
+    "reading": "わかもの",
+    "before": "町の",
+    "after": "が集まる。",
+    "meaning": "若い人。",
+    "difficulty": 3
+  },
+  {
+    "word": "都",
+    "reading": "みやこ",
+    "before": "昔の",
+    "after": "を訪ねる。",
+    "meaning": "政治や文化の中心地。",
+    "difficulty": 1
+  },
+  {
+    "word": "都市",
+    "reading": "とし",
+    "before": "大きな",
+    "after": "に住む。",
+    "meaning": "人口が多い町。",
+    "difficulty": 2
+  },
+  {
+    "word": "都会",
+    "reading": "とかい",
+    "before": "電車で",
+    "after": "へ行く。",
+    "meaning": "人や建物が多い地域。",
+    "difficulty": 2
+  },
+  {
+    "word": "都合",
+    "reading": "つごう",
+    "before": "明日の",
+    "after": "を聞く。",
+    "meaning": "予定や事情。",
+    "difficulty": 3
+  },
+  {
+    "word": "氷",
+    "reading": "こおり",
+    "before": "水に",
+    "after": "を入れる。",
+    "meaning": "凍った水。",
+    "difficulty": 1
+  },
+  {
+    "word": "氷水",
+    "reading": "こおりみず",
+    "before": "冷たい",
+    "after": "を飲む。",
+    "meaning": "氷の入った水。",
+    "difficulty": 2
+  },
+  {
+    "word": "氷山",
+    "reading": "ひょうざん",
+    "before": "海に",
+    "after": "が浮かぶ。",
+    "meaning": "海に浮かぶ巨大な氷。",
+    "difficulty": 2
+  },
+  {
+    "word": "氷河",
+    "reading": "ひょうが",
+    "before": "山の",
+    "after": "が動く。",
+    "meaning": "ゆっくり流れる巨大な氷。",
+    "difficulty": 3
+  },
+  {
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "before": "プールで",
+    "after": "。",
+    "meaning": "水の中を進む。",
+    "difficulty": 1
+  },
+  {
+    "word": "水泳",
+    "reading": "すいえい",
+    "before": "学校で",
+    "after": "を習う。",
+    "meaning": "水の中を泳ぐ運動。",
+    "difficulty": 2
+  },
+  {
+    "word": "競泳",
+    "reading": "きょうえい",
+    "before": "大会で",
+    "after": "を見る。",
+    "meaning": "泳ぐ速さを競う競技。",
+    "difficulty": 2
+  },
+  {
+    "word": "遠泳",
+    "reading": "えんえい",
+    "before": "海で",
+    "after": "をする。",
+    "meaning": "長い距離を泳ぐこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "有る",
+    "reading": "ある",
+    "before": "まだ時間が",
+    "after": "。",
+    "meaning": "存在する。",
+    "difficulty": 1
+  },
+  {
+    "word": "有名",
+    "reading": "ゆうめい",
+    "before": "町の",
+    "after": "な店に行く。",
+    "meaning": "広く知られていること。",
+    "difficulty": 2
+  },
+  {
+    "word": "有料",
+    "reading": "ゆうりょう",
+    "before": "この施設は",
+    "after": "だ。",
+    "meaning": "お金が必要なこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "有効",
+    "reading": "ゆうこう",
+    "before": "券は今日まで",
+    "after": "だ。",
+    "meaning": "効果があること。",
+    "difficulty": 3
+  },
+  {
+    "word": "返す",
+    "reading": "かえす",
+    "before": "本を",
+    "after": "。",
+    "meaning": "元の持ち主に戻す。",
+    "difficulty": 1
+  },
+  {
+    "word": "返事",
+    "reading": "へんじ",
+    "before": "手紙の",
+    "after": "を書く。",
+    "meaning": "呼びかけなどへの答え。",
+    "difficulty": 2
+  },
+  {
+    "word": "返却",
+    "reading": "へんきゃく",
+    "before": "本を",
+    "after": "する。",
+    "meaning": "借りた物を返すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "返金",
+    "reading": "へんきん",
+    "before": "代金を",
+    "after": "する。",
+    "meaning": "受け取ったお金を返すこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "before": "公園で",
+    "after": "。",
+    "meaning": "楽しんで過ごす。",
+    "difficulty": 1
+  },
+  {
+    "word": "遊び",
+    "reading": "あそび",
+    "before": "新しい",
+    "after": "を考える。",
+    "meaning": "楽しむための活動。",
+    "difficulty": 2
+  },
+  {
+    "word": "遊園地",
+    "reading": "ゆうえんち",
+    "before": "家族で",
+    "after": "に行く。",
+    "meaning": "遊具などがある施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "遊泳",
+    "reading": "ゆうえい",
+    "before": "ここでは",
+    "after": "が禁止だ。",
+    "meaning": "水の中を泳ぐこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "開く",
+    "reading": "ひらく",
+    "before": "本を",
+    "after": "。",
+    "meaning": "閉じたものを広げる。あくとも読む。",
+    "difficulty": 1
+  },
+  {
+    "word": "開ける",
+    "reading": "あける",
+    "before": "窓を",
+    "after": "。",
+    "meaning": "閉じたものを開いた状態にする。",
+    "difficulty": 2
+  },
+  {
+    "word": "開始",
+    "reading": "かいし",
+    "before": "試合を",
+    "after": "する。",
+    "meaning": "始めること。",
+    "difficulty": 2
+  },
+  {
+    "word": "開発",
+    "reading": "かいはつ",
+    "before": "新しい機械を",
+    "after": "する。",
+    "meaning": "新しい物や技術を作ること。",
+    "difficulty": 3
+  },
+  {
+    "word": "全員",
+    "reading": "ぜんいん",
+    "before": "クラスの",
+    "after": "が集まる。",
+    "meaning": "その場のすべての人。",
+    "difficulty": 2
+  },
+  {
+    "word": "安全",
+    "reading": "あんぜん",
+    "before": "道の",
+    "after": "を確かめる。",
+    "meaning": "危険がないこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "全体",
+    "reading": "ぜんたい",
+    "before": "絵の",
+    "after": "を見る。",
+    "meaning": "すべてを合わせたもの。",
+    "difficulty": 3
+  },
+  {
+    "word": "始まる",
+    "reading": "はじまる",
+    "before": "授業が",
+    "after": "。",
+    "meaning": "物事が起こり出す。",
+    "difficulty": 1
+  },
+  {
+    "word": "始める",
+    "reading": "はじめる",
+    "before": "勉強を",
+    "after": "。",
+    "meaning": "物事に取りかかる。",
+    "difficulty": 2
+  },
+  {
+    "word": "始業",
+    "reading": "しぎょう",
+    "before": "朝の",
+    "after": "時刻を守る。",
+    "meaning": "仕事や授業を始めること。",
+    "difficulty": 2
+  },
+  {
+    "word": "始発",
+    "reading": "しはつ",
+    "before": "朝の",
+    "after": "に乗る。",
+    "meaning": "その日の最初の便。",
+    "difficulty": 3
+  },
+  {
+    "word": "係",
+    "reading": "かかり",
+    "before": "図書の",
+    "after": "になる。",
+    "meaning": "仕事を担当する人。",
+    "difficulty": 1
+  },
+  {
+    "word": "関係",
+    "reading": "かんけい",
+    "before": "二つの物の",
+    "after": "を調べる。",
+    "meaning": "物事のつながり。",
+    "difficulty": 2
+  },
+  {
+    "word": "係員",
+    "reading": "かかりいん",
+    "before": "駅の",
+    "after": "に聞く。",
+    "meaning": "仕事を担当する人。",
+    "difficulty": 2
+  },
+  {
+    "word": "無関係",
+    "reading": "むかんけい",
+    "before": "事件とは",
+    "after": "だ。",
+    "meaning": "つながりがないこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "世界",
+    "reading": "せかい",
+    "before": "広い",
+    "after": "を知る。",
+    "meaning": "地球上の社会など。",
+    "difficulty": 1
+  },
+  {
+    "word": "世話",
+    "reading": "せわ",
+    "before": "犬の",
+    "after": "をする。",
+    "meaning": "面倒を見ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "世の中",
+    "reading": "よのなか",
+    "before": "広い",
+    "after": "を知る。",
+    "meaning": "人々が暮らす社会。",
+    "difficulty": 2
+  },
+  {
+    "word": "世代",
+    "reading": "せだい",
+    "before": "親の",
+    "after": "と比べる。",
+    "meaning": "同じ時代に生まれた人々。",
+    "difficulty": 3
+  },
+  {
+    "word": "終わる",
+    "reading": "おわる",
+    "before": "授業が",
+    "after": "。",
+    "meaning": "物事が済む。",
+    "difficulty": 1
+  },
+  {
+    "word": "終点",
+    "reading": "しゅうてん",
+    "before": "電車の",
+    "after": "で降りる。",
+    "meaning": "最後の地点。",
+    "difficulty": 2
+  },
+  {
+    "word": "終了",
+    "reading": "しゅうりょう",
+    "before": "試合が",
+    "after": "する。",
+    "meaning": "物事が終わること。",
+    "difficulty": 2
+  },
+  {
+    "word": "最終",
+    "reading": "さいしゅう",
+    "before": "大会の",
+    "after": "日を迎える。",
+    "meaning": "一番最後。",
+    "difficulty": 3
+  },
+  {
+    "word": "苦い",
+    "reading": "にがい",
+    "before": "この薬は",
+    "after": "。",
+    "meaning": "独特の苦味がある。",
+    "difficulty": 1
+  },
+  {
+    "word": "苦しい",
+    "reading": "くるしい",
+    "before": "走ると息が",
+    "after": "。",
+    "meaning": "つらい状態である。",
+    "difficulty": 2
+  },
+  {
+    "word": "苦手",
+    "reading": "にがて",
+    "before": "水泳が",
+    "after": "だ。",
+    "meaning": "得意でないこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "苦労",
+    "reading": "くろう",
+    "before": "準備に",
+    "after": "する。",
+    "meaning": "大変な思いをすること。",
+    "difficulty": 3
+  },
+  {
+    "word": "家族",
+    "reading": "かぞく",
+    "before": "みんなで",
+    "after": "写真を撮る。",
+    "meaning": "親子などの身近な集まり。",
+    "difficulty": 1
+  },
+  {
+    "word": "水族館",
+    "reading": "すいぞくかん",
+    "before": "魚を",
+    "after": "で見る。",
+    "meaning": "水の生き物を展示する施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "民族",
+    "reading": "みんぞく",
+    "before": "さまざまな",
+    "after": "の文化を学ぶ。",
+    "meaning": "文化などを共有する人々。",
+    "difficulty": 2
+  },
+  {
+    "word": "一族",
+    "reading": "いちぞく",
+    "before": "王の",
+    "after": "が登場する。",
+    "meaning": "同じ血筋の人々。",
+    "difficulty": 3
+  },
+  {
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "before": "短い",
+    "after": "を書く。",
+    "meaning": "言葉をつないで書いたもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "章",
+    "reading": "しょう",
+    "before": "本の次の",
+    "after": "を読む。",
+    "meaning": "文章の大きな区切り。",
+    "difficulty": 2
+  },
+  {
+    "word": "校章",
+    "reading": "こうしょう",
+    "before": "学校の",
+    "after": "を見る。",
+    "meaning": "学校を表すしるし。",
+    "difficulty": 2
+  },
+  {
+    "word": "勲章",
+    "reading": "くんしょう",
+    "before": "功績をたたえ",
+    "after": "を贈る。",
+    "meaning": "功績を認めて贈るしるし。",
+    "difficulty": 3
+  },
+  {
+    "word": "曲",
+    "reading": "きょく",
+    "before": "好きな",
+    "after": "を聞く。",
+    "meaning": "音楽の作品。",
+    "difficulty": 1
+  },
+  {
+    "word": "曲がる",
+    "reading": "まがる",
+    "before": "角を右に",
+    "after": "。",
+    "meaning": "向きが変わる。",
+    "difficulty": 2
+  },
+  {
+    "word": "作曲",
+    "reading": "さっきょく",
+    "before": "音楽を",
+    "after": "する。",
+    "meaning": "曲を作ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "曲線",
+    "reading": "きょくせん",
+    "before": "紙に",
+    "after": "を描く。",
+    "meaning": "曲がった線。",
+    "difficulty": 3
+  },
+  {
+    "word": "板",
+    "reading": "いた",
+    "before": "木の",
+    "after": "を切る。",
+    "meaning": "平たく薄い材料。",
+    "difficulty": 1
+  },
+  {
+    "word": "黒板",
+    "reading": "こくばん",
+    "before": "先生が",
+    "after": "に書く。",
+    "meaning": "教室で文字を書く板。",
+    "difficulty": 2
+  },
+  {
+    "word": "看板",
+    "reading": "かんばん",
+    "before": "店の",
+    "after": "を見る。",
+    "meaning": "店などを知らせる板。",
+    "difficulty": 2
+  },
+  {
+    "word": "鉄板",
+    "reading": "てっぱん",
+    "before": "熱い",
+    "after": "で肉を焼く。",
+    "meaning": "鉄でできた板。",
+    "difficulty": 3
+  },
+  {
+    "word": "品物",
+    "reading": "しなもの",
+    "before": "店で",
+    "after": "を買う。",
+    "meaning": "売買などの対象となる物。",
+    "difficulty": 1
+  },
+  {
+    "word": "作品",
+    "reading": "さくひん",
+    "before": "自分の",
+    "after": "を見せる。",
+    "meaning": "作り上げたもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "食品",
+    "reading": "しょくひん",
+    "before": "店で",
+    "after": "を選ぶ。",
+    "meaning": "食べるための品物。",
+    "difficulty": 2
+  },
+  {
+    "word": "品質",
+    "reading": "ひんしつ",
+    "before": "製品の",
+    "after": "を調べる。",
+    "meaning": "品物の性質や良さ。",
+    "difficulty": 3
+  },
+  {
+    "word": "皿",
+    "reading": "さら",
+    "before": "料理を",
+    "after": "にのせる。",
+    "meaning": "食べ物などをのせる器。",
+    "difficulty": 1
+  },
+  {
+    "word": "小皿",
+    "reading": "こざら",
+    "before": "しょうゆを",
+    "after": "に入れる。",
+    "meaning": "小さな皿。",
+    "difficulty": 2
+  },
+  {
+    "word": "大皿",
+    "reading": "おおざら",
+    "before": "料理を",
+    "after": "に盛る。",
+    "meaning": "大きな皿。",
+    "difficulty": 2
+  },
+  {
+    "word": "灰皿",
+    "reading": "はいざら",
+    "before": "机の",
+    "after": "を片づける。",
+    "meaning": "たばこの灰などを入れる器。",
+    "difficulty": 3
+  },
+  {
+    "word": "委員",
+    "reading": "いいん",
+    "before": "クラスの",
+    "after": "になる。",
+    "meaning": "仕事を任された人。",
+    "difficulty": 1
+  },
+  {
+    "word": "委員会",
+    "reading": "いいんかい",
+    "before": "学校の",
+    "after": "に出る。",
+    "meaning": "委員が集まって活動する組織。",
+    "difficulty": 2
+  },
+  {
+    "word": "委任",
+    "reading": "いにん",
+    "before": "手続きを",
+    "after": "する。",
+    "meaning": "仕事や権限を任せること。",
+    "difficulty": 2
+  },
+  {
+    "word": "委託",
+    "reading": "いたく",
+    "before": "仕事を会社に",
+    "after": "する。",
+    "meaning": "仕事を頼んで任せること。",
+    "difficulty": 3
+  },
+  {
+    "word": "店員",
+    "reading": "てんいん",
+    "before": "店の",
+    "after": "に聞く。",
+    "meaning": "店で働く人。",
+    "difficulty": 1
+  },
+  {
+    "word": "会員",
+    "reading": "かいいん",
+    "before": "クラブの",
+    "after": "になる。",
+    "meaning": "会に入っている人。",
+    "difficulty": 2
+  },
+  {
+    "word": "定員",
+    "reading": "ていいん",
+    "before": "バスの",
+    "after": "を守る。",
+    "meaning": "決められた人数。",
+    "difficulty": 2
+  },
+  {
+    "word": "人員",
+    "reading": "じんいん",
+    "before": "必要な",
+    "after": "を集める。",
+    "meaning": "仕事などに必要な人数。",
+    "difficulty": 3
+  },
+  {
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "before": "朝早く",
+    "after": "する。",
+    "meaning": "目的地へ向けて出ること。",
+    "difficulty": 1
+  },
+  {
+    "word": "発見",
+    "reading": "はっけん",
+    "before": "新しい虫を",
+    "after": "する。",
+    "meaning": "見つけること。",
+    "difficulty": 2
+  },
+  {
+    "word": "発明",
+    "reading": "はつめい",
+    "before": "便利な道具を",
+    "after": "する。",
+    "meaning": "新しい物や方法を考え出すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "発展",
+    "reading": "はってん",
+    "before": "町が",
+    "after": "する。",
+    "meaning": "より進んだ状態になること。",
+    "difficulty": 3
+  },
+  {
+    "word": "島",
+    "reading": "しま",
+    "before": "海に小さな",
+    "after": "がある。",
+    "meaning": "水に囲まれた陸地。",
+    "difficulty": 1
+  },
+  {
+    "word": "半島",
+    "reading": "はんとう",
+    "before": "地図で",
+    "after": "を探す。",
+    "meaning": "陸から海へ突き出た土地。",
+    "difficulty": 2
+  },
+  {
+    "word": "無人島",
+    "reading": "むじんとう",
+    "before": "船で",
+    "after": "へ行く。",
+    "meaning": "人が住んでいない島。",
+    "difficulty": 2
+  },
+  {
+    "word": "列島",
+    "reading": "れっとう",
+    "before": "日本",
+    "after": "を地図で見る。",
+    "meaning": "列のように連なる島々。",
+    "difficulty": 3
+  },
+  {
+    "word": "寒い",
+    "reading": "さむい",
+    "before": "冬の朝は",
+    "after": "。",
+    "meaning": "気温が低く冷たく感じる。",
+    "difficulty": 1
+  },
+  {
+    "word": "寒さ",
+    "reading": "さむさ",
+    "before": "冬の",
+    "after": "に耐える。",
+    "meaning": "寒いこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "寒気",
+    "reading": "さむけ",
+    "before": "熱が出て",
+    "after": "がする。",
+    "meaning": "体がぞくぞく寒く感じること。かんきとも読む。",
+    "difficulty": 2
+  },
+  {
+    "word": "寒冷",
+    "reading": "かんれい",
+    "before": "北の",
+    "after": "な地域に住む。",
+    "meaning": "気温が低く寒いこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "相手",
+    "reading": "あいて",
+    "before": "話す",
+    "after": "を見る。",
+    "meaning": "一緒に何かをする人。",
+    "difficulty": 1
+  },
+  {
+    "word": "相談",
+    "reading": "そうだん",
+    "before": "先生に",
+    "after": "する。",
+    "meaning": "話し合って考えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "相性",
+    "reading": "あいしょう",
+    "before": "二人の",
+    "after": "がよい。",
+    "meaning": "組み合わせの合い具合。",
+    "difficulty": 2
+  },
+  {
+    "word": "相互",
+    "reading": "そうご",
+    "before": "おたがいの",
+    "after": "理解を深める。",
+    "meaning": "双方が関わること。",
+    "difficulty": 3
+  },
+  {
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "before": "水がないと植物が",
+    "after": "。",
+    "meaning": "命がなくなる。",
+    "difficulty": 1
+  },
+  {
+    "word": "死体",
+    "reading": "したい",
+    "before": "虫の",
+    "after": "を見つける。",
+    "meaning": "命がなくなった体。",
+    "difficulty": 2
+  },
+  {
+    "word": "死亡",
+    "reading": "しぼう",
+    "before": "事故で人が",
+    "after": "する。",
+    "meaning": "人が死ぬこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "必死",
+    "reading": "ひっし",
+    "before": "逃げるために",
+    "after": "になる。",
+    "meaning": "全力を尽くす様子。",
+    "difficulty": 3
+  },
+  {
+    "word": "君",
+    "reading": "きみ",
+    "before": "これは",
+    "after": "の本だ。",
+    "meaning": "相手を指す言葉。",
+    "difficulty": 1
+  },
+  {
+    "word": "君主",
+    "reading": "くんしゅ",
+    "before": "国を治める",
+    "after": "がいる。",
+    "meaning": "国を治める王など。",
+    "difficulty": 2
+  },
+  {
+    "word": "君臨",
+    "reading": "くんりん",
+    "before": "王が国に",
+    "after": "する。",
+    "meaning": "上に立って支配すること。",
+    "difficulty": 2
+  },
+  {
+    "word": "安い",
+    "reading": "やすい",
+    "before": "この本は",
+    "after": "。",
+    "meaning": "値段が低い。",
+    "difficulty": 1
+  },
+  {
+    "word": "安心",
+    "reading": "あんしん",
+    "before": "無事と聞いて",
+    "after": "する。",
+    "meaning": "心配がなくなること。",
+    "difficulty": 2
+  },
+  {
+    "word": "安定",
+    "reading": "あんてい",
+    "before": "台が",
+    "after": "する。",
+    "meaning": "ぐらつかず落ち着くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "不安",
+    "reading": "ふあん",
+    "before": "明日の試験が",
+    "after": "だ。",
+    "meaning": "心配で落ち着かないこと。",
+    "difficulty": 3
+  },
+  {
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "before": "駅まで",
+    "after": "。",
+    "meaning": "早く行動する。",
+    "difficulty": 1
+  },
+  {
+    "word": "急行",
+    "reading": "きゅうこう",
+    "before": "駅で",
+    "after": "に乗る。",
+    "meaning": "停車駅が少ない列車など。",
+    "difficulty": 2
+  },
+  {
+    "word": "急病",
+    "reading": "きゅうびょう",
+    "before": "突然の",
+    "after": "で休む。",
+    "meaning": "急に起こる病気。",
+    "difficulty": 2
+  },
+  {
+    "word": "緊急",
+    "reading": "きんきゅう",
+    "before": "事故で",
+    "after": "の連絡が入る。",
+    "meaning": "急いで対応する必要があること。",
+    "difficulty": 3
+  },
+  {
+    "word": "橋",
+    "reading": "はし",
+    "before": "川にかかる",
+    "after": "を渡る。",
+    "meaning": "川などを越えるための構造物。",
+    "difficulty": 1
+  },
+  {
+    "word": "歩道橋",
+    "reading": "ほどうきょう",
+    "before": "道路を",
+    "after": "で渡る。",
+    "meaning": "歩行者が道路などを越える橋。",
+    "difficulty": 2
+  },
+  {
+    "word": "鉄橋",
+    "reading": "てっきょう",
+    "before": "列車が",
+    "after": "を渡る。",
+    "meaning": "鉄でできた橋。",
+    "difficulty": 2
+  },
+  {
+    "word": "架橋",
+    "reading": "かきょう",
+    "before": "川の",
+    "after": "工事が始まる。",
+    "meaning": "橋をかけること。",
+    "difficulty": 3
+  },
+  {
+    "word": "登る",
+    "reading": "のぼる",
+    "before": "山に",
+    "after": "。",
+    "meaning": "高い所へ進む。",
+    "difficulty": 1
+  },
+  {
+    "word": "登校",
+    "reading": "とうこう",
+    "before": "朝に",
+    "after": "する。",
+    "meaning": "学校へ行くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "登山",
+    "reading": "とざん",
+    "before": "休日に",
+    "after": "する。",
+    "meaning": "山に登ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "登録",
+    "reading": "とうろく",
+    "before": "名前を",
+    "after": "する。",
+    "meaning": "記録に載せること。",
+    "difficulty": 3
+  },
+  {
+    "word": "詩",
+    "reading": "し",
+    "before": "短い",
+    "after": "を書く。",
+    "meaning": "気持ちなどを言葉の響きも生かして表す作品。",
+    "difficulty": 1
+  },
+  {
+    "word": "詩人",
+    "reading": "しじん",
+    "before": "有名な",
+    "after": "の作品を読む。",
+    "meaning": "詩を作る人。",
+    "difficulty": 2
+  },
+  {
+    "word": "詩集",
+    "reading": "ししゅう",
+    "before": "図書館で",
+    "after": "を借りる。",
+    "meaning": "詩を集めた本。",
+    "difficulty": 2
+  },
+  {
+    "word": "集める",
+    "reading": "あつめる",
+    "before": "石を",
+    "after": "。",
+    "meaning": "一か所に寄せる。",
+    "difficulty": 1
+  },
+  {
+    "word": "集合",
+    "reading": "しゅうごう",
+    "before": "校庭に",
+    "after": "する。",
+    "meaning": "一か所に集まること。",
+    "difficulty": 2
+  },
+  {
+    "word": "集中",
+    "reading": "しゅうちゅう",
+    "before": "勉強に",
+    "after": "する。",
+    "meaning": "一つのことに力を集めること。",
+    "difficulty": 2
+  },
+  {
+    "word": "次",
+    "reading": "つぎ",
+    "before": "ぼくは",
+    "after": "の番だ。",
+    "meaning": "すぐ後のもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "次回",
+    "reading": "じかい",
+    "before": "続きは",
+    "after": "にする。",
+    "meaning": "次の機会。",
+    "difficulty": 2
+  },
+  {
+    "word": "目次",
+    "reading": "もくじ",
+    "before": "本の",
+    "after": "を見る。",
+    "meaning": "本の内容の順序を示す一覧。",
+    "difficulty": 2
+  },
+  {
+    "word": "暑い",
+    "reading": "あつい",
+    "before": "今日はとても",
+    "after": "。",
+    "meaning": "気温が高く感じる。",
+    "difficulty": 1
+  },
+  {
+    "word": "暑さ",
+    "reading": "あつさ",
+    "before": "夏の",
+    "after": "に負けない。",
+    "meaning": "暑いこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "残暑",
+    "reading": "ざんしょ",
+    "before": "秋になっても",
+    "after": "が続く。",
+    "meaning": "立秋を過ぎても残る暑さ。",
+    "difficulty": 2
+  },
+  {
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "before": "算数の",
+    "after": "を受ける。",
+    "meaning": "学校などで教える時間。",
+    "difficulty": 1
+  },
+  {
+    "word": "作業",
+    "reading": "さぎょう",
+    "before": "庭で",
+    "after": "をする。",
+    "meaning": "仕事を行うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "産業",
+    "reading": "さんぎょう",
+    "before": "町の",
+    "after": "を調べる。",
+    "meaning": "物やサービスを生み出す仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "実",
+    "reading": "み",
+    "before": "木に赤い",
+    "after": "がなる。",
+    "meaning": "植物の果実など。",
+    "difficulty": 1
+  },
+  {
+    "word": "実験",
+    "reading": "じっけん",
+    "before": "理科で",
+    "after": "をする。",
+    "meaning": "試して確かめること。",
+    "difficulty": 2
+  },
+  {
+    "word": "実力",
+    "reading": "じつりょく",
+    "before": "自分の",
+    "after": "を試す。",
+    "meaning": "実際に持っている力。",
+    "difficulty": 2
+  },
+  {
+    "word": "農家",
+    "reading": "のうか",
+    "before": "近くの",
+    "after": "から野菜を買う。",
+    "meaning": "農業を営む家や人。",
+    "difficulty": 1
+  },
+  {
+    "word": "農業",
+    "reading": "のうぎょう",
+    "before": "村で",
+    "after": "を営む。",
+    "meaning": "作物などを育てる仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "農薬",
+    "reading": "のうやく",
+    "before": "作物に",
+    "after": "を使う。",
+    "meaning": "作物の病害虫などを防ぐ薬。",
+    "difficulty": 2
+  },
+  {
+    "word": "命",
+    "reading": "いのち",
+    "before": "生き物の",
+    "after": "を大切にする。",
+    "meaning": "生きていること。",
+    "difficulty": 1
+  },
+  {
+    "word": "命令",
+    "reading": "めいれい",
+    "before": "隊長が",
+    "after": "を出す。",
+    "meaning": "するべきことを指示すること。",
+    "difficulty": 2
+  },
+  {
+    "word": "写す",
+    "reading": "うつす",
+    "before": "黒板の字を",
+    "after": "。",
+    "meaning": "同じように書き取る。",
+    "difficulty": 1
+  },
+  {
+    "word": "写真",
+    "reading": "しゃしん",
+    "before": "家族の",
+    "after": "を撮る。",
+    "meaning": "カメラなどで写した画像。",
+    "difficulty": 2
+  },
+  {
+    "word": "写生",
+    "reading": "しゃせい",
+    "before": "公園で",
+    "after": "をする。",
+    "meaning": "実物を見て絵を描くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "助ける",
+    "reading": "たすける",
+    "before": "困った人を",
+    "after": "。",
+    "meaning": "力を貸す。",
+    "difficulty": 1
+  },
+  {
+    "word": "助手",
+    "reading": "じょしゅ",
+    "before": "先生の",
+    "after": "になる。",
+    "meaning": "仕事を手伝う人。",
+    "difficulty": 2
+  },
+  {
+    "word": "救助",
+    "reading": "きゅうじょ",
+    "before": "海で人を",
+    "after": "する。",
+    "meaning": "危険から助け出すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "落ちる",
+    "reading": "おちる",
+    "before": "木から実が",
+    "after": "。",
+    "meaning": "上から下へ移動する。",
+    "difficulty": 1
+  },
+  {
+    "word": "落とす",
+    "reading": "おとす",
+    "before": "財布を",
+    "after": "。",
+    "meaning": "下へ落ちるようにする。",
+    "difficulty": 2
+  },
+  {
+    "word": "落下",
+    "reading": "らっか",
+    "before": "石が",
+    "after": "する。",
+    "meaning": "上から下へ落ちること。",
+    "difficulty": 2
+  },
+  {
+    "word": "進む",
+    "reading": "すすむ",
+    "before": "前に",
+    "after": "。",
+    "meaning": "先へ行く。",
+    "difficulty": 1
+  },
+  {
+    "word": "進行",
+    "reading": "しんこう",
+    "before": "工事が",
+    "after": "する。",
+    "meaning": "物事が進むこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "進歩",
+    "reading": "しんぽ",
+    "before": "技術が",
+    "after": "する。",
+    "meaning": "より良くなること。",
+    "difficulty": 2
+  },
+  {
+    "word": "役",
+    "reading": "やく",
+    "before": "劇で王の",
+    "after": "をする。",
+    "meaning": "担当する仕事や人物。",
+    "difficulty": 1
+  },
+  {
+    "word": "役目",
+    "reading": "やくめ",
+    "before": "自分の",
+    "after": "を果たす。",
+    "meaning": "任された仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "役割",
+    "reading": "やくわり",
+    "before": "それぞれの",
+    "after": "を決める。",
+    "meaning": "分担する仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "勝つ",
+    "reading": "かつ",
+    "before": "試合に",
+    "after": "。",
+    "meaning": "相手より優れた結果を出す。",
+    "difficulty": 1
+  },
+  {
+    "word": "勝負",
+    "reading": "しょうぶ",
+    "before": "友だちと",
+    "after": "する。",
+    "meaning": "勝ち負けを競うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "優勝",
+    "reading": "ゆうしょう",
+    "before": "大会で",
+    "after": "する。",
+    "meaning": "競技で一番になること。",
+    "difficulty": 2
+  },
+  {
+    "word": "負ける",
+    "reading": "まける",
+    "before": "試合に",
+    "after": "。",
+    "meaning": "相手に勝てない。",
+    "difficulty": 1
+  },
+  {
+    "word": "負う",
+    "reading": "おう",
+    "before": "責任を",
+    "after": "。",
+    "meaning": "引き受ける。",
+    "difficulty": 2
+  },
+  {
+    "word": "負担",
+    "reading": "ふたん",
+    "before": "体の",
+    "after": "を減らす。",
+    "meaning": "引き受ける重さや仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "地区",
+    "reading": "ちく",
+    "before": "この",
+    "after": "を歩く。",
+    "meaning": "区切られた地域。",
+    "difficulty": 1
+  },
+  {
+    "word": "区別",
+    "reading": "くべつ",
+    "before": "二つの物を",
+    "after": "する。",
+    "meaning": "違いを見分けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "区域",
+    "reading": "くいき",
+    "before": "立入禁止の",
+    "after": "に入らない。",
+    "meaning": "区切られた範囲。",
+    "difficulty": 2
+  },
+  {
+    "word": "県",
+    "reading": "けん",
+    "before": "住んでいる",
+    "after": "を地図で探す。",
+    "meaning": "地方自治体の一種。",
+    "difficulty": 1
+  },
+  {
+    "word": "県庁",
+    "reading": "けんちょう",
+    "before": "見学で",
+    "after": "へ行く。",
+    "meaning": "県の行政を行う役所。",
+    "difficulty": 2
+  },
+  {
+    "word": "県民",
+    "reading": "けんみん",
+    "before": "多くの",
+    "after": "が集まる。",
+    "meaning": "県に住む人々。",
+    "difficulty": 2
+  },
+  {
+    "word": "一丁目",
+    "reading": "いっちょうめ",
+    "before": "駅前の",
+    "after": "に住む。",
+    "meaning": "住所の区分の一つ。",
+    "difficulty": 1
+  },
+  {
+    "word": "丁寧",
+    "reading": "ていねい",
+    "before": "文字を",
+    "after": "に書く。",
+    "meaning": "注意深く心を込める様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "包丁",
+    "reading": "ほうちょう",
+    "before": "野菜を",
+    "after": "で切る。",
+    "meaning": "料理に使う刃物。",
+    "difficulty": 2
+  },
+  {
+    "word": "屋根",
+    "reading": "やね",
+    "before": "家の",
+    "after": "を直す。",
+    "meaning": "建物の上を覆う部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "本屋",
+    "reading": "ほんや",
+    "before": "近くの",
+    "after": "で本を買う。",
+    "meaning": "本を売る店。",
+    "difficulty": 2
+  },
+  {
+    "word": "屋外",
+    "reading": "おくがい",
+    "before": "晴れたので",
+    "after": "で遊ぶ。",
+    "meaning": "建物の外。",
+    "difficulty": 2
+  },
+  {
+    "word": "根",
+    "reading": "ね",
+    "before": "植物の",
+    "after": "が伸びる。",
+    "meaning": "植物を支え水などを吸う部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "大根",
+    "reading": "だいこん",
+    "before": "畑で",
+    "after": "を抜く。",
+    "meaning": "白い根などを食べる野菜。",
+    "difficulty": 2
+  },
+  {
+    "word": "根拠",
+    "reading": "こんきょ",
+    "before": "考えの",
+    "after": "を示す。",
+    "meaning": "判断のもととなる理由。",
+    "difficulty": 2
+  },
+  {
+    "word": "投げる",
+    "reading": "なげる",
+    "before": "ボールを",
+    "after": "。",
+    "meaning": "手から勢いよく放つ。",
+    "difficulty": 1
+  },
+  {
+    "word": "投手",
+    "reading": "とうしゅ",
+    "before": "野球の",
+    "after": "が球を投げる。",
+    "meaning": "野球で球を投げる選手。",
+    "difficulty": 2
+  },
+  {
+    "word": "投票",
+    "reading": "とうひょう",
+    "before": "選挙で",
+    "after": "する。",
+    "meaning": "票を入れて意思を示すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "球",
+    "reading": "たま",
+    "before": "丸い",
+    "after": "を転がす。",
+    "meaning": "丸い物。きゅうとも読む。",
+    "difficulty": 1
+  },
+  {
+    "word": "野球",
+    "reading": "やきゅう",
+    "before": "公園で",
+    "after": "をする。",
+    "meaning": "球を打ったり投げたりする競技。",
+    "difficulty": 2
+  },
+  {
+    "word": "地球",
+    "reading": "ちきゅう",
+    "before": "私たちは",
+    "after": "に住む。",
+    "meaning": "私たちが住む惑星。",
+    "difficulty": 2
+  },
+  {
+    "word": "打つ",
+    "reading": "うつ",
+    "before": "ボールを",
+    "after": "。",
+    "meaning": "物に力を加えてたたく。",
+    "difficulty": 1
+  },
+  {
+    "word": "打者",
+    "reading": "だしゃ",
+    "before": "次の",
+    "after": "が立つ。",
+    "meaning": "野球で球を打つ人。",
+    "difficulty": 2
+  },
+  {
+    "word": "打開",
+    "reading": "だかい",
+    "before": "難しい状況を",
+    "after": "する。",
+    "meaning": "行き詰まりを切り開くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "主",
+    "reading": "ぬし",
+    "before": "この家の",
+    "after": "に会う。",
+    "meaning": "持ち主など。しゅとも読む。",
+    "difficulty": 1
+  },
+  {
+    "word": "主人公",
+    "reading": "しゅじんこう",
+    "before": "物語の",
+    "after": "が旅に出る。",
+    "meaning": "物語の中心人物。",
+    "difficulty": 2
+  },
+  {
+    "word": "主張",
+    "reading": "しゅちょう",
+    "before": "自分の考えを",
+    "after": "する。",
+    "meaning": "意見を強く述べること。",
+    "difficulty": 2
+  },
+  {
+    "word": "化ける",
+    "reading": "ばける",
+    "before": "キツネが人に",
+    "after": "。",
+    "meaning": "別の姿になる。",
+    "difficulty": 1
+  },
+  {
+    "word": "変化",
+    "reading": "へんか",
+    "before": "天気が",
+    "after": "する。",
+    "meaning": "様子が変わること。",
+    "difficulty": 2
+  },
+  {
+    "word": "化学",
+    "reading": "かがく",
+    "before": "物質を",
+    "after": "で学ぶ。",
+    "meaning": "物質の性質や変化を研究する学問。",
+    "difficulty": 2
+  },
+  {
+    "word": "鉄",
+    "reading": "てつ",
+    "before": "この棒は",
+    "after": "でできている。",
+    "meaning": "金属の一種。",
+    "difficulty": 1
+  },
+  {
+    "word": "鉄道",
+    "reading": "てつどう",
+    "before": "町に",
+    "after": "が通る。",
+    "meaning": "線路を使う交通機関。",
+    "difficulty": 2
+  },
+  {
+    "word": "鉄分",
+    "reading": "てつぶん",
+    "before": "食事で",
+    "after": "をとる。",
+    "meaning": "物に含まれる鉄の成分。",
+    "difficulty": 2
+  },
+  {
+    "word": "真ん中",
+    "reading": "まんなか",
+    "before": "紙の",
+    "after": "に丸を描く。",
+    "meaning": "ちょうど中央。",
+    "difficulty": 1
+  },
+  {
+    "word": "真夜中",
+    "reading": "まよなか",
+    "before": "星を",
+    "after": "に見る。",
+    "meaning": "夜の深い時間。",
+    "difficulty": 2
+  },
+  {
+    "word": "真実",
+    "reading": "しんじつ",
+    "before": "事件の",
+    "after": "を知る。",
+    "meaning": "うそでない本当のこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "客",
+    "reading": "きゃく",
+    "before": "店に",
+    "after": "が来る。",
+    "meaning": "訪ねて来る人。",
+    "difficulty": 1
+  },
+  {
+    "word": "乗客",
+    "reading": "じょうきゃく",
+    "before": "電車の",
+    "after": "が降りる。",
+    "meaning": "乗り物に乗る人。",
+    "difficulty": 2
+  },
+  {
+    "word": "観客",
+    "reading": "かんきゃく",
+    "before": "多くの",
+    "after": "が拍手する。",
+    "meaning": "劇や試合などを見る人。",
+    "difficulty": 2
+  },
+  {
+    "word": "着る",
+    "reading": "きる",
+    "before": "上着を",
+    "after": "。",
+    "meaning": "衣服を身につける。",
+    "difficulty": 1
+  },
+  {
+    "word": "着く",
+    "reading": "つく",
+    "before": "駅に",
+    "after": "。",
+    "meaning": "目的地に到達する。",
+    "difficulty": 2
+  },
+  {
+    "word": "到着",
+    "reading": "とうちゃく",
+    "before": "電車が",
+    "after": "する。",
+    "meaning": "目的地に着くこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "送る",
+    "reading": "おくる",
+    "before": "手紙を",
+    "after": "。",
+    "meaning": "相手に届くようにする。",
+    "difficulty": 1
+  },
+  {
+    "word": "放送",
+    "reading": "ほうそう",
+    "before": "テレビで番組を",
+    "after": "する。",
+    "meaning": "電波などで番組を届けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "送信",
+    "reading": "そうしん",
+    "before": "メールを",
+    "after": "する。",
+    "meaning": "情報を相手に送ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "病院",
+    "reading": "びょういん",
+    "before": "熱が出て",
+    "after": "へ行く。",
+    "meaning": "病気などを治療する施設。",
+    "difficulty": 1
+  },
+  {
+    "word": "入院",
+    "reading": "にゅういん",
+    "before": "治療のため",
+    "after": "する。",
+    "meaning": "病院に泊まって治療を受けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "寺院",
+    "reading": "じいん",
+    "before": "古い",
+    "after": "を訪ねる。",
+    "meaning": "仏教のお寺。",
+    "difficulty": 2
+  },
+  {
+    "word": "皮",
+    "reading": "かわ",
+    "before": "リンゴの",
+    "after": "をむく。",
+    "meaning": "物の外側を覆う部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "皮肉",
+    "reading": "ひにく",
+    "before": "相手に",
+    "after": "を言う。",
+    "meaning": "遠回しに相手を批判する言葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "皮膚",
+    "reading": "ひふ",
+    "before": "乾燥から",
+    "after": "を守る。",
+    "meaning": "体の表面を覆う組織。",
+    "difficulty": 2
+  },
+  {
+    "word": "受ける",
+    "reading": "うける",
+    "before": "試験を",
+    "after": "。",
+    "meaning": "働きかけなどを引き受ける。",
+    "difficulty": 1
+  },
+  {
+    "word": "受付",
+    "reading": "うけつけ",
+    "before": "会場の",
+    "after": "へ行く。",
+    "meaning": "申し込みなどを受ける場所。",
+    "difficulty": 2
+  },
+  {
+    "word": "受賞",
+    "reading": "じゅしょう",
+    "before": "作品が賞を得て",
+    "after": "する。",
+    "meaning": "賞を受けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "消す",
+    "reading": "けす",
+    "before": "電気を",
+    "after": "。",
+    "meaning": "明かりなどをなくす。",
+    "difficulty": 1
+  },
+  {
+    "word": "消防",
+    "reading": "しょうぼう",
+    "before": "町の",
+    "after": "活動を学ぶ。",
+    "meaning": "火事を防ぎ消す活動。",
+    "difficulty": 2
+  },
+  {
+    "word": "消費",
+    "reading": "しょうひ",
+    "before": "電力を",
+    "after": "する。",
+    "meaning": "物やエネルギーを使うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "出荷",
+    "reading": "しゅっか",
+    "before": "野菜を",
+    "after": "する。",
+    "meaning": "商品を送り出すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "負荷",
+    "reading": "ふか",
+    "before": "機械に",
+    "after": "がかかる。",
+    "meaning": "物にかかる力や負担。",
+    "difficulty": 2
+  },
+  {
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "before": "箱を",
+    "after": "。",
+    "meaning": "別の場所へ移す。",
+    "difficulty": 1
+  },
+  {
+    "word": "太陽",
+    "reading": "たいよう",
+    "before": "東から",
+    "after": "が昇る。",
+    "meaning": "地球を照らす恒星。",
+    "difficulty": 1
+  },
+  {
+    "word": "陽気",
+    "reading": "ようき",
+    "before": "彼は",
+    "after": "な人だ。",
+    "meaning": "明るく楽しそうな様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "陽光",
+    "reading": "ようこう",
+    "before": "春の",
+    "after": "を浴びる。",
+    "meaning": "太陽の光。",
+    "difficulty": 2
+  },
+  {
+    "word": "道路",
+    "reading": "どうろ",
+    "before": "広い",
+    "after": "を渡る。",
+    "meaning": "人や車が通る道。",
+    "difficulty": 1
+  },
+  {
+    "word": "線路",
+    "reading": "せんろ",
+    "before": "電車が",
+    "after": "を走る。",
+    "meaning": "鉄道のレールなど。",
+    "difficulty": 2
+  },
+  {
+    "word": "経路",
+    "reading": "けいろ",
+    "before": "目的地までの",
+    "after": "を調べる。",
+    "meaning": "通って行く道筋。",
+    "difficulty": 2
+  },
+  {
+    "word": "昔",
+    "reading": "むかし",
+    "before": "ずっと",
+    "after": "の話を聞く。",
+    "meaning": "過ぎ去った時代。",
+    "difficulty": 1
+  },
+  {
+    "word": "昔話",
+    "reading": "むかしばなし",
+    "before": "祖母から",
+    "after": "を聞く。",
+    "meaning": "昔から伝わる話。",
+    "difficulty": 2
+  },
+  {
+    "word": "今昔",
+    "reading": "こんじゃく",
+    "before": "町の",
+    "after": "を比べる。",
+    "meaning": "今と昔。",
+    "difficulty": 2
+  },
+  {
+    "word": "服",
+    "reading": "ふく",
+    "before": "新しい",
+    "after": "を着る。",
+    "meaning": "身につける衣類。",
+    "difficulty": 1
+  },
+  {
+    "word": "制服",
+    "reading": "せいふく",
+    "before": "学校の",
+    "after": "を着る。",
+    "meaning": "決められた服。",
+    "difficulty": 2
+  },
+  {
+    "word": "克服",
+    "reading": "こくふく",
+    "before": "苦手なことを",
+    "after": "する。",
+    "meaning": "困難を乗り越えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "両手",
+    "reading": "りょうて",
+    "before": "箱を",
+    "after": "で持つ。",
+    "meaning": "左右の手。",
+    "difficulty": 1
+  },
+  {
+    "word": "両方",
+    "reading": "りょうほう",
+    "before": "二つの",
+    "after": "を選ぶ。",
+    "meaning": "二つとも。",
+    "difficulty": 2
+  },
+  {
+    "word": "両立",
+    "reading": "りょうりつ",
+    "before": "仕事と勉強を",
+    "after": "する。",
+    "meaning": "二つのことを同時に成り立たせること。",
+    "difficulty": 2
+  },
+  {
+    "word": "軽い",
+    "reading": "かるい",
+    "before": "この箱は",
+    "after": "。",
+    "meaning": "重さが少ない。",
+    "difficulty": 1
+  },
+  {
+    "word": "軽食",
+    "reading": "けいしょく",
+    "before": "昼に",
+    "after": "をとる。",
+    "meaning": "簡単な食事。",
+    "difficulty": 2
+  },
+  {
+    "word": "軽率",
+    "reading": "けいそつ",
+    "before": "よく考えず",
+    "after": "な行動をする。",
+    "meaning": "深く考えず行動する様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "道具",
+    "reading": "どうぐ",
+    "before": "工作の",
+    "after": "を用意する。",
+    "meaning": "何かをするための物。",
+    "difficulty": 1
+  },
+  {
+    "word": "家具",
+    "reading": "かぐ",
+    "before": "部屋に",
+    "after": "を置く。",
+    "meaning": "机やいすなど。",
+    "difficulty": 2
+  },
+  {
+    "word": "具体",
+    "reading": "ぐたい",
+    "before": "話の",
+    "after": "例を挙げる。",
+    "meaning": "はっきりした形や内容。",
+    "difficulty": 2
+  },
+  {
+    "word": "温かい",
+    "reading": "あたたかい",
+    "before": "このスープは",
+    "after": "。",
+    "meaning": "ほどよく熱を感じる。",
+    "difficulty": 1
+  },
+  {
+    "word": "温度",
+    "reading": "おんど",
+    "before": "水の",
+    "after": "を測る。",
+    "meaning": "熱さや冷たさの度合い。",
+    "difficulty": 2
+  },
+  {
+    "word": "温暖",
+    "reading": "おんだん",
+    "before": "この地域は",
+    "after": "だ。",
+    "meaning": "気候が暖かいこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "今度",
+    "reading": "こんど",
+    "before": "また",
+    "after": "遊ぼう。",
+    "meaning": "次の機会など。",
+    "difficulty": 1
+  },
+  {
+    "word": "角度",
+    "reading": "かくど",
+    "before": "三角形の",
+    "after": "を測る。",
+    "meaning": "二つの線の開き具合。",
+    "difficulty": 2
+  },
+  {
+    "word": "程度",
+    "reading": "ていど",
+    "before": "被害の",
+    "after": "を調べる。",
+    "meaning": "物事の度合い。",
+    "difficulty": 2
+  },
+  {
+    "word": "美しい",
+    "reading": "うつくしい",
+    "before": "夕焼けが",
+    "after": "。",
+    "meaning": "きれいで心を引く。",
+    "difficulty": 1
+  },
+  {
+    "word": "美術",
+    "reading": "びじゅつ",
+    "before": "学校で",
+    "after": "を学ぶ。",
+    "meaning": "絵や彫刻などの芸術。",
+    "difficulty": 2
+  },
+  {
+    "word": "美徳",
+    "reading": "びとく",
+    "before": "正直さは",
+    "after": "だ。",
+    "meaning": "優れた人柄や行い。",
+    "difficulty": 2
+  },
+  {
+    "word": "短い",
+    "reading": "みじかい",
+    "before": "このひもは",
+    "after": "。",
+    "meaning": "長さや時間が少ない。",
+    "difficulty": 1
+  },
+  {
+    "word": "短所",
+    "reading": "たんしょ",
+    "before": "自分の",
+    "after": "を知る。",
+    "meaning": "優れていないところ。",
+    "difficulty": 2
+  },
+  {
+    "word": "短縮",
+    "reading": "たんしゅく",
+    "before": "時間を",
+    "after": "する。",
+    "meaning": "長さや時間を短くすること。",
+    "difficulty": 2
+  },
+  {
+    "word": "整える",
+    "reading": "ととのえる",
+    "before": "机の上を",
+    "after": "。",
+    "meaning": "きちんとした状態にする。",
+    "difficulty": 1
+  },
+  {
+    "word": "整理",
+    "reading": "せいり",
+    "before": "本を",
+    "after": "する。",
+    "meaning": "物を片づけまとめること。",
+    "difficulty": 2
+  },
+  {
+    "word": "整備",
+    "reading": "せいび",
+    "before": "道路を",
+    "after": "する。",
+    "meaning": "使いやすい状態にすること。",
+    "difficulty": 2
+  },
+  {
+    "word": "指",
+    "reading": "ゆび",
+    "before": "手の",
+    "after": "を曲げる。",
+    "meaning": "手足の先の分かれた部分。",
+    "difficulty": 1
+  },
+  {
+    "word": "指す",
+    "reading": "さす",
+    "before": "地図を",
+    "after": "。",
+    "meaning": "方向などを示す。",
+    "difficulty": 2
+  },
+  {
+    "word": "指示",
+    "reading": "しじ",
+    "before": "先生の",
+    "after": "を聞く。",
+    "meaning": "することを示すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "植える",
+    "reading": "うえる",
+    "before": "庭に花を",
+    "after": "。",
+    "meaning": "植物を土に入れて育てる。",
+    "difficulty": 1
+  },
+  {
+    "word": "植林",
+    "reading": "しょくりん",
+    "before": "山に",
+    "after": "する。",
+    "meaning": "木を植えて林を作ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "研ぐ",
+    "reading": "とぐ",
+    "before": "包丁を",
+    "after": "。",
+    "meaning": "刃を鋭くする。",
+    "difficulty": 1
+  },
+  {
+    "word": "研究",
+    "reading": "けんきゅう",
+    "before": "星について",
+    "after": "する。",
+    "meaning": "詳しく調べて明らかにすること。",
+    "difficulty": 2
+  },
+  {
+    "word": "研修",
+    "reading": "けんしゅう",
+    "before": "先生が",
+    "after": "を受ける。",
+    "meaning": "知識や技術を学ぶこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "究める",
+    "reading": "きわめる",
+    "before": "学問を",
+    "after": "。",
+    "meaning": "深く調べ尽くす。",
+    "difficulty": 1
+  },
+  {
+    "word": "探究",
+    "reading": "たんきゅう",
+    "before": "自然の謎を",
+    "after": "する。",
+    "meaning": "深く調べて明らかにすること。",
+    "difficulty": 2
+  },
+  {
+    "word": "究極",
+    "reading": "きゅうきょく",
+    "before": "これが",
+    "after": "の目標だ。",
+    "meaning": "最後に行き着くところ。",
+    "difficulty": 2
+  },
+  {
+    "word": "深い",
+    "reading": "ふかい",
+    "before": "この池は",
+    "after": "。",
+    "meaning": "底までの距離が大きい。",
+    "difficulty": 1
+  },
+  {
+    "word": "深夜",
+    "reading": "しんや",
+    "before": "星を",
+    "after": "に見る。",
+    "meaning": "夜遅い時間。",
+    "difficulty": 2
+  },
+  {
+    "word": "深刻",
+    "reading": "しんこく",
+    "before": "問題が",
+    "after": "だ。",
+    "meaning": "事態が重大なこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "代わり",
+    "reading": "かわり",
+    "before": "兄の",
+    "after": "に行く。",
+    "meaning": "別の人や物が役目をすること。",
+    "difficulty": 1
+  },
+  {
+    "word": "時代",
+    "reading": "じだい",
+    "before": "昔の",
+    "after": "を調べる。",
+    "meaning": "ある特徴を持つ時期。",
+    "difficulty": 2
+  },
+  {
+    "word": "代金",
+    "reading": "だいきん",
+    "before": "商品の",
+    "after": "を払う。",
+    "meaning": "品物などの値段。",
+    "difficulty": 2
+  },
+  {
+    "word": "乗る",
+    "reading": "のる",
+    "before": "バスに",
+    "after": "。",
+    "meaning": "乗り物などの上に移る。",
+    "difficulty": 1
+  },
+  {
+    "word": "乗車",
+    "reading": "じょうしゃ",
+    "before": "駅で電車に",
+    "after": "する。",
+    "meaning": "乗り物に乗ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "乗り換え",
+    "reading": "のりかえ",
+    "before": "次の駅で",
+    "after": "をする。",
+    "meaning": "別の乗り物に移ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "飲む",
+    "reading": "のむ",
+    "before": "水を",
+    "after": "。",
+    "meaning": "液体などを口から体に入れる。",
+    "difficulty": 1
+  },
+  {
+    "word": "飲み物",
+    "reading": "のみもの",
+    "before": "冷たい",
+    "after": "を買う。",
+    "meaning": "飲むための物。",
+    "difficulty": 2
+  },
+  {
+    "word": "飲料",
+    "reading": "いんりょう",
+    "before": "店で",
+    "after": "を選ぶ。",
+    "meaning": "飲むための液体。",
+    "difficulty": 2
+  },
+  {
+    "word": "流れる",
+    "reading": "ながれる",
+    "before": "川の水が",
+    "after": "。",
+    "meaning": "水などが移動する。",
+    "difficulty": 1
+  },
+  {
+    "word": "流行",
+    "reading": "りゅうこう",
+    "before": "新しい遊びが",
+    "after": "する。",
+    "meaning": "広くはやること。",
+    "difficulty": 2
+  },
+  {
+    "word": "交流",
+    "reading": "こうりゅう",
+    "before": "他の学校と",
+    "after": "する。",
+    "meaning": "互いに関わり合うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "炭",
+    "reading": "すみ",
+    "before": "火をおこすため",
+    "after": "を使う。",
+    "meaning": "木などを蒸し焼きにした燃料。",
+    "difficulty": 1
+  },
+  {
+    "word": "石炭",
+    "reading": "せきたん",
+    "before": "昔は",
+    "after": "を燃料にした。",
+    "meaning": "地中から取れる燃料。",
+    "difficulty": 2
+  },
+  {
+    "word": "炭酸",
+    "reading": "たんさん",
+    "before": "水に",
+    "after": "ガスを入れる。",
+    "meaning": "二酸化炭素が水に溶けてできる酸。",
+    "difficulty": 2
+  },
+  {
+    "word": "平ら",
+    "reading": "たいら",
+    "before": "地面を",
+    "after": "にする。",
+    "meaning": "でこぼこがない様子。",
+    "difficulty": 1
+  },
+  {
+    "word": "平日",
+    "reading": "へいじつ",
+    "before": "店は",
+    "after": "に開く。",
+    "meaning": "休日などではない日。",
+    "difficulty": 2
+  },
+  {
+    "word": "平等",
+    "reading": "びょうどう",
+    "before": "みんなを",
+    "after": "に扱う。",
+    "meaning": "差別せず同じように扱うこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "和食",
+    "reading": "わしょく",
+    "before": "夕飯に",
+    "after": "を食べる。",
+    "meaning": "日本風の料理。",
+    "difficulty": 1
+  },
+  {
+    "word": "平和",
+    "reading": "へいわ",
+    "before": "世界の",
+    "after": "を願う。",
+    "meaning": "争いがなく穏やかなこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "和らぐ",
+    "reading": "やわらぐ",
+    "before": "痛みが",
+    "after": "。",
+    "meaning": "程度が弱くなる。",
+    "difficulty": 2
+  },
+  {
+    "word": "銀",
+    "reading": "ぎん",
+    "before": "指輪は",
+    "after": "でできている。",
+    "meaning": "白く光る金属の一種。",
+    "difficulty": 1
+  },
+  {
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "before": "お金を",
+    "after": "に預ける。",
+    "meaning": "お金を預かったり貸したりする施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "銀河",
+    "reading": "ぎんが",
+    "before": "宇宙の",
+    "after": "を観察する。",
+    "meaning": "多数の星などが集まったもの。",
+    "difficulty": 2
+  },
+  {
+    "word": "鼻",
+    "reading": "はな",
+    "before": "花の香りを",
+    "after": "で感じる。",
+    "meaning": "においを感じる器官。",
+    "difficulty": 1
+  },
+  {
+    "word": "鼻水",
+    "reading": "はなみず",
+    "before": "風邪で",
+    "after": "が出る。",
+    "meaning": "鼻から出る液体。",
+    "difficulty": 2
+  },
+  {
+    "word": "鼻炎",
+    "reading": "びえん",
+    "before": "花粉で",
+    "after": "になる。",
+    "meaning": "鼻の粘膜の炎症。",
+    "difficulty": 2
+  },
+  {
+    "word": "神",
+    "reading": "かみ",
+    "before": "昔話に",
+    "after": "が登場する。",
+    "meaning": "人を超えた力を持つとされる存在。",
+    "difficulty": 1
+  },
+  {
+    "word": "神社",
+    "reading": "じんじゃ",
+    "before": "近くの",
+    "after": "へ行く。",
+    "meaning": "神をまつる施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "神経",
+    "reading": "しんけい",
+    "before": "体の",
+    "after": "の働きを学ぶ。",
+    "meaning": "体の情報を伝える組織。",
+    "difficulty": 2
+  },
+  {
+    "word": "祭り",
+    "reading": "まつり",
+    "before": "町の",
+    "after": "に行く。",
+    "meaning": "神をまつったり楽しんだりする行事。",
+    "difficulty": 1
+  },
+  {
+    "word": "文化祭",
+    "reading": "ぶんかさい",
+    "before": "学校の",
+    "after": "で発表する。",
+    "meaning": "文化活動を発表する行事。",
+    "difficulty": 2
+  },
+  {
+    "word": "祭典",
+    "reading": "さいてん",
+    "before": "スポーツの",
+    "after": "が開かれる。",
+    "meaning": "大きな祝いの行事。",
+    "difficulty": 2
+  },
+  {
+    "word": "歯",
+    "reading": "は",
+    "before": "食後に",
+    "after": "をみがく。",
+    "meaning": "口の中で食べ物をかむもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "歯車",
+    "reading": "はぐるま",
+    "before": "機械の",
+    "after": "が回る。",
+    "meaning": "歯がかみ合って力を伝える車輪。",
+    "difficulty": 2
+  },
+  {
+    "word": "歯科",
+    "reading": "しか",
+    "before": "虫歯を",
+    "after": "で診てもらう。",
+    "meaning": "歯などを治療する医学の分野。",
+    "difficulty": 2
+  },
+  {
+    "word": "医師",
+    "reading": "いし",
+    "before": "病気を",
+    "after": "に相談する。",
+    "meaning": "病気やけがを診る資格を持つ人。",
+    "difficulty": 1
+  },
+  {
+    "word": "医学",
+    "reading": "いがく",
+    "before": "大学で",
+    "after": "を学ぶ。",
+    "meaning": "病気や治療などを研究する学問。",
+    "difficulty": 2
+  },
+  {
+    "word": "医療",
+    "reading": "いりょう",
+    "before": "地域の",
+    "after": "を支える。",
+    "meaning": "病気やけがを治す活動。",
+    "difficulty": 2
+  },
+  {
+    "word": "坂",
+    "reading": "さか",
+    "before": "急な",
+    "after": "を上る。",
+    "meaning": "傾いた道。",
+    "difficulty": 1
+  },
+  {
+    "word": "坂道",
+    "reading": "さかみち",
+    "before": "自転車で",
+    "after": "を下る。",
+    "meaning": "傾斜のある道。",
+    "difficulty": 2
+  },
+  {
+    "word": "上り坂",
+    "reading": "のぼりざか",
+    "before": "長い",
+    "after": "を歩く。",
+    "meaning": "上へ向かう坂。",
+    "difficulty": 2
+  },
+  {
+    "word": "薬",
+    "reading": "くすり",
+    "before": "病気の",
+    "after": "を飲む。",
+    "meaning": "病気などの治療に使う物。",
+    "difficulty": 1
+  },
+  {
+    "word": "薬品",
+    "reading": "やくひん",
+    "before": "実験の",
+    "after": "を扱う。",
+    "meaning": "化学や治療などに使う物質。",
+    "difficulty": 2
+  },
+  {
+    "word": "薬剤師",
+    "reading": "やくざいし",
+    "before": "薬について",
+    "after": "に聞く。",
+    "meaning": "薬を調剤する資格を持つ人。",
+    "difficulty": 2
+  },
+  {
+    "word": "箱",
+    "reading": "はこ",
+    "before": "おもちゃを",
+    "after": "に入れる。",
+    "meaning": "物を入れる容器。",
+    "difficulty": 1
+  },
+  {
+    "word": "本箱",
+    "reading": "ほんばこ",
+    "before": "本を",
+    "after": "にしまう。",
+    "meaning": "本を入れる家具など。",
+    "difficulty": 2
+  },
+  {
+    "word": "箱庭",
+    "reading": "はこにわ",
+    "before": "小さな",
+    "after": "を作る。",
+    "meaning": "箱などの中に作る小さな庭。",
+    "difficulty": 2
+  },
+  {
+    "word": "湯",
+    "reading": "ゆ",
+    "before": "風呂に",
+    "after": "を入れる。",
+    "meaning": "温かい水。",
+    "difficulty": 1
+  },
+  {
+    "word": "熱湯",
+    "reading": "ねっとう",
+    "before": "茶わんに",
+    "after": "を注ぐ。",
+    "meaning": "非常に熱い湯。",
+    "difficulty": 2
+  },
+  {
+    "word": "銭湯",
+    "reading": "せんとう",
+    "before": "町の",
+    "after": "へ行く。",
+    "meaning": "料金を払って入る共同浴場。",
+    "difficulty": 2
+  },
+  {
+    "word": "他",
+    "reading": "ほか",
+    "before": "それは",
+    "after": "の人の本だ。",
+    "meaning": "別のものや人。たとも読む。",
+    "difficulty": 1
+  },
+  {
+    "word": "他人",
+    "reading": "たにん",
+    "before": "道で",
+    "after": "に会う。",
+    "meaning": "自分以外の人など。",
+    "difficulty": 2
+  },
+  {
+    "word": "他国",
+    "reading": "たこく",
+    "before": "日本と",
+    "after": "を比べる。",
+    "meaning": "別の国。",
+    "difficulty": 2
+  },
+  {
+    "word": "対戦",
+    "reading": "たいせん",
+    "before": "強い相手と",
+    "after": "する。",
+    "meaning": "相手と競い合うこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "反対",
+    "reading": "はんたい",
+    "before": "意見に",
+    "after": "する。",
+    "meaning": "賛成しないことや逆の方向。",
+    "difficulty": 2
+  },
+  {
+    "word": "対策",
+    "reading": "たいさく",
+    "before": "暑さの",
+    "after": "を考える。",
+    "meaning": "問題に対応する方法。",
+    "difficulty": 2
+  },
+  {
+    "word": "洋服",
+    "reading": "ようふく",
+    "before": "新しい",
+    "after": "を着る。",
+    "meaning": "西洋風の衣服。",
+    "difficulty": 1
+  },
+  {
+    "word": "太平洋",
+    "reading": "たいへいよう",
+    "before": "船で",
+    "after": "を渡る。",
+    "meaning": "日本の東などに広がる大きな海。",
+    "difficulty": 2
+  },
+  {
+    "word": "洋上",
+    "reading": "ようじょう",
+    "before": "船が",
+    "after": "を進む。",
+    "meaning": "海の上。",
+    "difficulty": 2
+  },
+  {
+    "word": "湖",
+    "reading": "みずうみ",
+    "before": "大きな",
+    "after": "を見に行く。",
+    "meaning": "陸に囲まれた水のたまった場所。",
+    "difficulty": 1
+  },
+  {
+    "word": "湖畔",
+    "reading": "こはん",
+    "before": "静かな",
+    "after": "を歩く。",
+    "meaning": "湖のほとり。",
+    "difficulty": 2
+  },
+  {
+    "word": "湖水",
+    "reading": "こすい",
+    "before": "澄んだ",
+    "after": "を調べる。",
+    "meaning": "湖の水。",
+    "difficulty": 2
+  },
+  {
+    "word": "酒",
+    "reading": "さけ",
+    "before": "大人が",
+    "after": "を飲む。",
+    "meaning": "アルコールを含む飲み物。",
+    "difficulty": 1
+  },
+  {
+    "word": "日本酒",
+    "reading": "にほんしゅ",
+    "before": "米から",
+    "after": "を造る。",
+    "meaning": "米などから造る日本の酒。",
+    "difficulty": 2
+  },
+  {
+    "word": "酒造",
+    "reading": "しゅぞう",
+    "before": "町の",
+    "after": "会社を見学する。",
+    "meaning": "酒を造ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "油",
+    "reading": "あぶら",
+    "before": "フライパンに",
+    "after": "をひく。",
+    "meaning": "水に溶けにくい液体など。",
+    "difficulty": 1
+  },
+  {
+    "word": "石油",
+    "reading": "せきゆ",
+    "before": "地下から",
+    "after": "を取り出す。",
+    "meaning": "燃料や材料になる天然の油。",
+    "difficulty": 2
+  },
+  {
+    "word": "油断",
+    "reading": "ゆだん",
+    "before": "試合で",
+    "after": "しない。",
+    "meaning": "気をゆるめて注意を怠ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "拾う",
+    "reading": "ひろう",
+    "before": "落とした物を",
+    "after": "。",
+    "meaning": "落ちている物を取る。",
+    "difficulty": 1
+  },
+  {
+    "word": "拾い物",
+    "reading": "ひろいもの",
+    "before": "道での",
+    "after": "を届ける。",
+    "meaning": "拾った物。",
+    "difficulty": 2
+  },
+  {
+    "word": "収拾",
+    "reading": "しゅうしゅう",
+    "before": "混乱を",
+    "after": "する。",
+    "meaning": "乱れた状態をまとめること。",
+    "difficulty": 2
+  },
+  {
+    "word": "羊",
+    "reading": "ひつじ",
+    "before": "牧場で",
+    "after": "を見る。",
+    "meaning": "毛などを利用する動物。",
+    "difficulty": 1
+  },
+  {
+    "word": "羊毛",
+    "reading": "ようもう",
+    "before": "セーターは",
+    "after": "でできている。",
+    "meaning": "羊の毛。",
+    "difficulty": 2
+  },
+  {
+    "word": "羊羹",
+    "reading": "ようかん",
+    "before": "お茶と",
+    "after": "を食べる。",
+    "meaning": "あんなどを固めた和菓子。",
+    "difficulty": 2
+  },
+  {
+    "word": "駅",
+    "reading": "えき",
+    "before": "電車に乗りに",
+    "after": "へ行く。",
+    "meaning": "列車などが止まる施設。",
+    "difficulty": 1
+  },
+  {
+    "word": "駅前",
+    "reading": "えきまえ",
+    "before": "友だちと",
+    "after": "で会う。",
+    "meaning": "駅の前の地域。",
+    "difficulty": 2
+  },
+  {
+    "word": "駅伝",
+    "reading": "えきでん",
+    "before": "学校で",
+    "after": "大会を開く。",
+    "meaning": "たすきをつないで走る競技。",
+    "difficulty": 2
+  },
+  {
+    "word": "港",
+    "reading": "みなと",
+    "before": "船が",
+    "after": "に入る。",
+    "meaning": "船が出入りする場所。",
+    "difficulty": 1
+  },
+  {
+    "word": "空港",
+    "reading": "くうこう",
+    "before": "飛行機に乗りに",
+    "after": "へ行く。",
+    "meaning": "飛行機が発着する施設。",
+    "difficulty": 2
+  },
+  {
+    "word": "港湾",
+    "reading": "こうわん",
+    "before": "町の",
+    "after": "施設を整える。",
+    "meaning": "船が出入りする港やその周辺。",
+    "difficulty": 2
+  },
+  {
+    "word": "境界",
+    "reading": "きょうかい",
+    "before": "土地の",
+    "after": "を調べる。",
+    "meaning": "二つの範囲の境目。",
+    "difficulty": 1
+  },
+  {
+    "word": "限界",
+    "reading": "げんかい",
+    "before": "力の",
+    "after": "を知る。",
+    "meaning": "それ以上進めない境目。",
+    "difficulty": 2
+  },
+  {
+    "word": "業界",
+    "reading": "ぎょうかい",
+    "before": "出版の",
+    "after": "について学ぶ。",
+    "meaning": "同じ種類の仕事をする人々の社会。",
+    "difficulty": 2
+  },
+  {
+    "word": "期間",
+    "reading": "きかん",
+    "before": "工事の",
+    "after": "を調べる。",
+    "meaning": "ある始まりから終わりまでの時間。",
+    "difficulty": 1
+  },
+  {
+    "word": "期待",
+    "reading": "きたい",
+    "before": "良い結果を",
+    "after": "する。",
+    "meaning": "良いことが起きると望むこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "期限",
+    "reading": "きげん",
+    "before": "提出の",
+    "after": "を守る。",
+    "meaning": "決められた最後の日など。",
+    "difficulty": 2
+  },
+  {
+    "word": "勉強",
+    "reading": "べんきょう",
+    "before": "家で",
+    "after": "する。",
+    "meaning": "知識などを学ぶこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "勤勉",
+    "reading": "きんべん",
+    "before": "彼は",
+    "after": "な人だ。",
+    "meaning": "まじめに仕事や学習をする様子。",
+    "difficulty": 2
+  },
+  {
+    "word": "勉学",
+    "reading": "べんがく",
+    "before": "大学で",
+    "after": "に励む。",
+    "meaning": "学問を学ぶこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "学級",
+    "reading": "がっきゅう",
+    "before": "学校の",
+    "after": "で話し合う。",
+    "meaning": "学校のクラス。",
+    "difficulty": 1
+  },
+  {
+    "word": "上級",
+    "reading": "じょうきゅう",
+    "before": "水泳の",
+    "after": "コースに進む。",
+    "meaning": "高い段階。",
+    "difficulty": 2
+  },
+  {
+    "word": "階級",
+    "reading": "かいきゅう",
+    "before": "競技の体重別の",
+    "after": "を調べる。",
+    "meaning": "段階による区分。",
+    "difficulty": 2
+  },
+  {
+    "word": "式",
+    "reading": "しき",
+    "before": "算数の",
+    "after": "を書く。",
+    "meaning": "計算などを表す記号の並びや儀式。",
+    "difficulty": 1
+  },
+  {
+    "word": "入学式",
+    "reading": "にゅうがくしき",
+    "before": "学校の",
+    "after": "に出る。",
+    "meaning": "入学を祝う行事。",
+    "difficulty": 2
+  },
+  {
+    "word": "方式",
+    "reading": "ほうしき",
+    "before": "新しい",
+    "after": "を採用する。",
+    "meaning": "決まった方法。",
+    "difficulty": 2
+  },
+  {
+    "word": "列",
+    "reading": "れつ",
+    "before": "一つの",
+    "after": "に並ぶ。",
+    "meaning": "人や物が並んだもの。",
+    "difficulty": 1
+  },
+  {
+    "word": "列車",
+    "reading": "れっしゃ",
+    "before": "駅で",
+    "after": "に乗る。",
+    "meaning": "線路を走る車両。",
+    "difficulty": 2
+  },
+  {
+    "word": "行列",
+    "reading": "ぎょうれつ",
+    "before": "店の前に",
+    "after": "ができる。",
+    "meaning": "人などが長く並ぶこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "予定",
+    "reading": "よてい",
+    "before": "明日の",
+    "after": "を決める。",
+    "meaning": "前もって決めたこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "予測",
+    "reading": "よそく",
+    "before": "今後の天気を",
+    "after": "する。",
+    "meaning": "これから起きることを見通すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "冗談",
+    "reading": "じょうだん",
+    "before": "友だちが",
+    "after": "を言う。",
+    "meaning": "遊びや笑いのために言う言葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "対談",
+    "reading": "たいだん",
+    "before": "二人の作家が",
+    "after": "する。",
+    "meaning": "二人が向かい合って話すこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "反る",
+    "reading": "そる",
+    "before": "板が乾いて",
+    "after": "。",
+    "meaning": "弓のように曲がる。",
+    "difficulty": 1
+  },
+  {
+    "word": "反応",
+    "reading": "はんのう",
+    "before": "音に犬が",
+    "after": "する。",
+    "meaning": "働きかけに応じて変化すること。",
+    "difficulty": 2
+  },
+  {
+    "word": "反省",
+    "reading": "はんせい",
+    "before": "自分の行動を",
+    "after": "する。",
+    "meaning": "自分の行動を振り返ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "注ぐ",
+    "reading": "そそぐ",
+    "before": "コップに水を",
+    "after": "。",
+    "meaning": "液体を流し入れる。",
+    "difficulty": 1
+  },
+  {
+    "word": "注文",
+    "reading": "ちゅうもん",
+    "before": "店で料理を",
+    "after": "する。",
+    "meaning": "品物などを頼むこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "注目",
+    "reading": "ちゅうもく",
+    "before": "新しい発明に",
+    "after": "する。",
+    "meaning": "注意して見ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "暗い",
+    "reading": "くらい",
+    "before": "夜の道は",
+    "after": "。",
+    "meaning": "光が少ない。",
+    "difficulty": 1
+  },
+  {
+    "word": "暗記",
+    "reading": "あんき",
+    "before": "九九を",
+    "after": "する。",
+    "meaning": "覚えて言えるようにすること。",
+    "difficulty": 2
+  },
+  {
+    "word": "暗号",
+    "reading": "あんごう",
+    "before": "秘密の",
+    "after": "を解く。",
+    "meaning": "内容を隠すための記号や言葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "悪い",
+    "reading": "わるい",
+    "before": "今日は天気が",
+    "after": "。",
+    "meaning": "良くない。",
+    "difficulty": 1
+  },
+  {
+    "word": "悪口",
+    "reading": "わるくち",
+    "before": "人の",
+    "after": "を言わない。",
+    "meaning": "人を悪く言う言葉。",
+    "difficulty": 2
+  },
+  {
+    "word": "悪化",
+    "reading": "あっか",
+    "before": "状況が",
+    "after": "する。",
+    "meaning": "悪くなること。",
+    "difficulty": 2
+  },
+  {
+    "word": "岸",
+    "reading": "きし",
+    "before": "船が川の",
+    "after": "に近づく。",
+    "meaning": "水と陸が接するところ。",
+    "difficulty": 1
+  },
+  {
+    "word": "海岸",
+    "reading": "かいがん",
+    "before": "夏に",
+    "after": "を歩く。",
+    "meaning": "海と陸が接する地域。",
+    "difficulty": 2
+  },
+  {
+    "word": "対岸",
+    "reading": "たいがん",
+    "before": "川の",
+    "after": "に渡る。",
+    "meaning": "向こう側の岸。",
+    "difficulty": 2
+  },
+  {
+    "word": "放す",
+    "reading": "はなす",
+    "before": "鳥を空へ",
+    "after": "。",
+    "meaning": "自由にする。",
+    "difficulty": 1
+  },
+  {
+    "word": "放課後",
+    "reading": "ほうかご",
+    "before": "学校の",
+    "after": "に遊ぶ。",
+    "meaning": "授業が終わった後。",
+    "difficulty": 2
+  },
+  {
+    "word": "放置",
+    "reading": "ほうち",
+    "before": "ごみを",
+    "after": "しない。",
+    "meaning": "そのままにしておくこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "幸せ",
+    "reading": "しあわせ",
+    "before": "家族の",
+    "after": "を願う。",
+    "meaning": "満ち足りていること。",
+    "difficulty": 1
+  },
+  {
+    "word": "幸福",
+    "reading": "こうふく",
+    "before": "人々の",
+    "after": "を願う。",
+    "meaning": "幸せなこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "幸運",
+    "reading": "こううん",
+    "before": "思わぬ",
+    "after": "に恵まれる。",
+    "meaning": "運が良いこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "悲しい",
+    "reading": "かなしい",
+    "before": "別れは",
+    "after": "。",
+    "meaning": "心が痛むような気持ちだ。",
+    "difficulty": 1
+  },
+  {
+    "word": "悲鳴",
+    "reading": "ひめい",
+    "before": "驚いて",
+    "after": "を上げる。",
+    "meaning": "恐怖や苦痛で出す叫び声。",
+    "difficulty": 2
+  },
+  {
+    "word": "悲劇",
+    "reading": "ひげき",
+    "before": "戦争の",
+    "after": "を伝える。",
+    "meaning": "悲しい出来事や結末の劇。",
+    "difficulty": 2
+  },
+  {
+    "word": "血",
+    "reading": "ち",
+    "before": "傷から",
+    "after": "が出る。",
+    "meaning": "体の中を流れる赤い液体。",
+    "difficulty": 1
+  },
+  {
+    "word": "血液",
+    "reading": "けつえき",
+    "before": "体を",
+    "after": "が巡る。",
+    "meaning": "体に酸素などを運ぶ液体。",
+    "difficulty": 2
+  },
+  {
+    "word": "出血",
+    "reading": "しゅっけつ",
+    "before": "傷から",
+    "after": "する。",
+    "meaning": "血が血管の外へ出ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "申す",
+    "reading": "もうす",
+    "before": "田中と",
+    "after": "。",
+    "meaning": "言うのへりくだった言い方。",
+    "difficulty": 1
+  },
+  {
+    "word": "申し込む",
+    "reading": "もうしこむ",
+    "before": "大会に",
+    "after": "。",
+    "meaning": "参加などの希望を伝える。",
+    "difficulty": 2
+  },
+  {
+    "word": "申請",
+    "reading": "しんせい",
+    "before": "許可を",
+    "after": "する。",
+    "meaning": "役所などに願い出ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "理由",
+    "reading": "りゆう",
+    "before": "遅れた",
+    "after": "を話す。",
+    "meaning": "物事が起こったわけ。",
+    "difficulty": 1
+  },
+  {
+    "word": "自由",
+    "reading": "じゆう",
+    "before": "好きな絵を",
+    "after": "に描く。",
+    "meaning": "しばられず自分で決められること。",
+    "difficulty": 2
+  },
+  {
+    "word": "由来",
+    "reading": "ゆらい",
+    "before": "地名の",
+    "after": "を調べる。",
+    "meaning": "物事の始まりやいきさつ。",
+    "difficulty": 2
+  },
+  {
+    "word": "想像",
+    "reading": "そうぞう",
+    "before": "未来の町を",
+    "after": "する。",
+    "meaning": "頭の中に思い描くこと。",
+    "difficulty": 1
+  },
+  {
+    "word": "発想",
+    "reading": "はっそう",
+    "before": "新しい",
+    "after": "を生かす。",
+    "meaning": "考えを思いつくこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "商店",
+    "reading": "しょうてん",
+    "before": "町の",
+    "after": "で買う。",
+    "meaning": "品物を売る店。",
+    "difficulty": 1
+  },
+  {
+    "word": "商品",
+    "reading": "しょうひん",
+    "before": "店に",
+    "after": "が並ぶ。",
+    "meaning": "売るための品物。",
+    "difficulty": 2
+  },
+  {
+    "word": "商業",
+    "reading": "しょうぎょう",
+    "before": "町の",
+    "after": "が発展する。",
+    "meaning": "品物などを売買する仕事。",
+    "difficulty": 2
+  },
+  {
+    "word": "昭和",
+    "reading": "しょうわ",
+    "before": "祖父が",
+    "after": "に生まれた。",
+    "meaning": "1926年から1989年までの元号。",
+    "difficulty": 1
+  },
+  {
+    "word": "昭和時代",
+    "reading": "しょうわじだい",
+    "before": "昔の",
+    "after": "の暮らしを調べる。",
+    "meaning": "昭和という元号が使われた時代。",
+    "difficulty": 2
+  },
+  {
+    "word": "昭和初期",
+    "reading": "しょうわしょき",
+    "before": "写真は",
+    "after": "のものだ。",
+    "meaning": "昭和の始めごろ。",
+    "difficulty": 2
+  },
+  {
+    "word": "手帳",
+    "reading": "てちょう",
+    "before": "予定を",
+    "after": "に書く。",
+    "meaning": "持ち歩ける小さな記録用の本。",
+    "difficulty": 1
+  },
+  {
+    "word": "日記帳",
+    "reading": "にっきちょう",
+    "before": "毎日",
+    "after": "に書く。",
+    "meaning": "日記を書くためのノート。",
+    "difficulty": 2
+  },
+  {
+    "word": "帳簿",
+    "reading": "ちょうぼ",
+    "before": "店の",
+    "after": "を確認する。",
+    "meaning": "お金や品物の出入りなどを記録する本。",
+    "difficulty": 2
+  },
+  {
+    "word": "車庫",
+    "reading": "しゃこ",
+    "before": "車を",
+    "after": "に入れる。",
+    "meaning": "車をしまう建物。",
+    "difficulty": 1
+  },
+  {
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "before": "牛乳を",
+    "after": "に入れる。",
+    "meaning": "食品などを冷やして保存する機械。",
+    "difficulty": 2
+  },
+  {
+    "word": "倉庫",
+    "reading": "そうこ",
+    "before": "荷物を",
+    "after": "にしまう。",
+    "meaning": "物を保管する建物。",
+    "difficulty": 2
+  },
+  {
+    "word": "転ぶ",
+    "reading": "ころぶ",
+    "before": "走っていて",
+    "after": "。",
+    "meaning": "倒れる。",
+    "difficulty": 1
+  },
+  {
+    "word": "回転",
+    "reading": "かいてん",
+    "before": "車輪が",
+    "after": "する。",
+    "meaning": "軸などを中心に回ること。",
+    "difficulty": 2
+  },
+  {
+    "word": "転換",
+    "reading": "てんかん",
+    "before": "方針を",
+    "after": "する。",
+    "meaning": "別の方向や状態に変えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "第一",
+    "reading": "だいいち",
+    "before": "安全を",
+    "after": "に考える。",
+    "meaning": "順番の最初。",
+    "difficulty": 1
+  },
+  {
+    "word": "第二",
+    "reading": "だいに",
+    "before": "次は",
+    "after": "の問題だ。",
+    "meaning": "順番の二番目。",
+    "difficulty": 2
+  },
+  {
+    "word": "次第",
+    "reading": "しだい",
+    "before": "天気は",
+    "after": "に良くなる。",
+    "meaning": "だんだん変化する様子など。",
+    "difficulty": 2
+  },
+  {
+    "word": "福袋",
+    "reading": "ふくぶくろ",
+    "before": "正月に",
+    "after": "を買う。",
+    "meaning": "いろいろな商品を詰めた袋。",
+    "difficulty": 2
+  },
+  {
+    "word": "福祉",
+    "reading": "ふくし",
+    "before": "地域の",
+    "after": "を学ぶ。",
+    "meaning": "人々の暮らしを支え幸せを増やすこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "等しい",
+    "reading": "ひとしい",
+    "before": "二つの長さは",
+    "after": "。",
+    "meaning": "同じである。",
+    "difficulty": 1
+  },
+  {
+    "word": "等分",
+    "reading": "とうぶん",
+    "before": "ケーキを三",
+    "after": "する。",
+    "meaning": "同じ大きさなどに分けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "同等",
+    "reading": "どうとう",
+    "before": "二つは",
+    "after": "の価値がある。",
+    "meaning": "程度や価値が同じこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "定める",
+    "reading": "さだめる",
+    "before": "新しい規則を",
+    "after": "。",
+    "meaning": "決める。",
+    "difficulty": 1
+  },
+  {
+    "word": "定規",
+    "reading": "じょうぎ",
+    "before": "線を",
+    "after": "で引く。",
+    "meaning": "直線などを引く道具。",
+    "difficulty": 2
+  },
+  {
+    "word": "確定",
+    "reading": "かくてい",
+    "before": "日程が",
+    "after": "する。",
+    "meaning": "はっきり決まること。",
+    "difficulty": 2
+  },
+  {
+    "word": "宮殿",
+    "reading": "きゅうでん",
+    "before": "王が",
+    "after": "に住む。",
+    "meaning": "王などが住む立派な建物。",
+    "difficulty": 1
+  },
+  {
+    "word": "神宮",
+    "reading": "じんぐう",
+    "before": "伊勢の",
+    "after": "を訪ねる。",
+    "meaning": "格式の高い神社など。",
+    "difficulty": 2
+  },
+  {
+    "word": "宮中",
+    "reading": "きゅうちゅう",
+    "before": "昔の",
+    "after": "の行事を調べる。",
+    "meaning": "天皇の宮殿の中。",
+    "difficulty": 2
+  },
+  {
+    "word": "宿",
+    "reading": "やど",
+    "before": "旅の途中で",
+    "after": "を探す。",
+    "meaning": "泊まる場所。",
+    "difficulty": 1
+  },
+  {
+    "word": "宿泊",
+    "reading": "しゅくはく",
+    "before": "旅館に",
+    "after": "する。",
+    "meaning": "よその場所に泊まること。",
+    "difficulty": 2
+  },
+  {
+    "word": "宿命",
+    "reading": "しゅくめい",
+    "before": "主人公が",
+    "after": "に立ち向かう。",
+    "meaning": "避けられないとされる運命。",
+    "difficulty": 2
+  },
+  {
+    "word": "追う",
+    "reading": "おう",
+    "before": "逃げる犬を",
+    "after": "。",
+    "meaning": "後を追いかける。",
+    "difficulty": 1
+  },
+  {
+    "word": "追加",
+    "reading": "ついか",
+    "before": "料理を",
+    "after": "する。",
+    "meaning": "後から加えること。",
+    "difficulty": 2
+  },
+  {
+    "word": "追跡",
+    "reading": "ついせき",
+    "before": "動物の足跡を",
+    "after": "する。",
+    "meaning": "後をたどること。",
+    "difficulty": 2
+  },
+  {
+    "word": "庭",
+    "reading": "にわ",
+    "before": "家の",
+    "after": "で遊ぶ。",
+    "meaning": "建物のそばの屋外の場所。",
+    "difficulty": 1
+  },
+  {
+    "word": "家庭",
+    "reading": "かてい",
+    "before": "それぞれの",
+    "after": "で話し合う。",
+    "meaning": "家族の生活の場。",
+    "difficulty": 2
+  },
+  {
+    "word": "庭園",
+    "reading": "ていえん",
+    "before": "美しい",
+    "after": "を散歩する。",
+    "meaning": "草木などを整えた庭。",
+    "difficulty": 2
+  },
+  {
+    "word": "旅",
+    "reading": "たび",
+    "before": "遠い町へ",
+    "after": "に出る。",
+    "meaning": "住んでいる所を離れて出かけること。",
+    "difficulty": 1
+  },
+  {
+    "word": "旅行",
+    "reading": "りょこう",
+    "before": "家族で",
+    "after": "する。",
+    "meaning": "別の土地へ出かけること。",
+    "difficulty": 2
+  },
+  {
+    "word": "旅客",
+    "reading": "りょかく",
+    "before": "船で",
+    "after": "を運ぶ。",
+    "meaning": "旅行する人や乗客。",
+    "difficulty": 2
+  },
+  {
+    "word": "息",
+    "reading": "いき",
+    "before": "大きく",
+    "after": "を吸う。",
+    "meaning": "呼吸する空気。",
+    "difficulty": 1
+  },
+  {
+    "word": "息子",
+    "reading": "むすこ",
+    "before": "父が",
+    "after": "と遊ぶ。",
+    "meaning": "男の子である自分の子。",
+    "difficulty": 2
+  },
+  {
+    "word": "休息",
+    "reading": "きゅうそく",
+    "before": "仕事の後に",
+    "after": "をとる。",
+    "meaning": "体や心を休めること。",
+    "difficulty": 2
+  },
+  {
+    "word": "階段",
+    "reading": "かいだん",
+    "before": "二階へ",
+    "after": "で上る。",
+    "meaning": "段を使って上下に移動する設備。",
+    "difficulty": 1
+  },
+  {
+    "word": "二階",
+    "reading": "にかい",
+    "before": "家の",
+    "after": "に上がる。",
+    "meaning": "建物の下から二番目の階。",
+    "difficulty": 2
+  },
+  {
+    "word": "段階",
+    "reading": "だんかい",
+    "before": "次の",
+    "after": "に進む。",
+    "meaning": "順序を追って進む一つ一つの区切り。",
+    "difficulty": 2
+  },
+  {
+    "word": "重い",
+    "reading": "おもい",
+    "before": "この箱は",
+    "after": "。",
+    "meaning": "重さが大きい。",
+    "difficulty": 1
+  },
+  {
+    "word": "重なる",
+    "reading": "かさなる",
+    "before": "紙が何枚も",
+    "after": "。",
+    "meaning": "上に別の物がのる。",
+    "difficulty": 2
+  },
+  {
+    "word": "重要",
+    "reading": "じゅうよう",
+    "before": "これは",
+    "after": "な知らせだ。",
+    "meaning": "とても大切なこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "畑",
+    "reading": "はたけ",
+    "before": "野菜を",
+    "after": "で育てる。",
+    "meaning": "作物を育てる土地。",
+    "difficulty": 1
+  },
+  {
+    "word": "花畑",
+    "reading": "はなばたけ",
+    "before": "広い",
+    "after": "を歩く。",
+    "meaning": "花がたくさん咲く畑。",
+    "difficulty": 2
+  },
+  {
+    "word": "田畑",
+    "reading": "たはた",
+    "before": "村に",
+    "after": "が広がる。",
+    "meaning": "田んぼと畑。",
+    "difficulty": 2
+  },
+  {
+    "word": "去る",
+    "reading": "さる",
+    "before": "鳥が飛び立って",
+    "after": "。",
+    "meaning": "その場所から離れる。",
+    "difficulty": 1
+  },
+  {
+    "word": "去年",
+    "reading": "きょねん",
+    "before": "この木を",
+    "after": "植えた。",
+    "meaning": "今年の一つ前の年。",
+    "difficulty": 2
+  },
+  {
+    "word": "過去",
+    "reading": "かこ",
+    "before": "町の",
+    "after": "を調べる。",
+    "meaning": "すでに過ぎた時。",
+    "difficulty": 2
+  },
+  {
+    "word": "お礼",
+    "reading": "おれい",
+    "before": "友だちに",
+    "after": "を言う。",
+    "meaning": "感謝を表す言葉や行い。",
+    "difficulty": 1
+  },
+  {
+    "word": "礼儀",
+    "reading": "れいぎ",
+    "before": "人に対する",
+    "after": "を学ぶ。",
+    "meaning": "人に敬意を示すための作法。",
+    "difficulty": 2
+  },
+  {
+    "word": "失礼",
+    "reading": "しつれい",
+    "before": "人に",
+    "after": "なことを言う。",
+    "meaning": "礼儀に欠けること。",
+    "difficulty": 2
+  },
+  {
+    "word": "待つ",
+    "reading": "まつ",
+    "before": "バスを",
+    "after": "。",
+    "meaning": "来るまでそのままでいる。",
+    "difficulty": 1
+  },
+  {
+    "word": "招待",
+    "reading": "しょうたい",
+    "before": "友だちを家に",
+    "after": "する。",
+    "meaning": "客として呼ぶこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "待機",
+    "reading": "たいき",
+    "before": "出番まで",
+    "after": "する。",
+    "meaning": "すぐ行動できるよう待つこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "秒",
+    "reading": "びょう",
+    "before": "一",
+    "after": "ずつ数える。",
+    "meaning": "時間の単位で一分の六十分の一。",
+    "difficulty": 1
+  },
+  {
+    "word": "秒針",
+    "reading": "びょうしん",
+    "before": "時計の",
+    "after": "が動く。",
+    "meaning": "秒を示す時計の針。",
+    "difficulty": 2
+  },
+  {
+    "word": "病気",
+    "reading": "びょうき",
+    "before": "風邪などの",
+    "after": "に気をつける。",
+    "meaning": "体や心の働きが悪くなること。",
+    "difficulty": 1
+  },
+  {
+    "word": "病室",
+    "reading": "びょうしつ",
+    "before": "入院中は",
+    "after": "で過ごす。",
+    "meaning": "患者が入院する部屋。",
+    "difficulty": 2
+  },
+  {
+    "word": "病む",
+    "reading": "やむ",
+    "before": "心を",
+    "after": "人を支える。",
+    "meaning": "病気になることや悩むこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "児童",
+    "reading": "じどう",
+    "before": "学校の",
+    "after": "が集まる。",
+    "meaning": "子ども、特に小学生。",
+    "difficulty": 1
+  },
+  {
+    "word": "童話",
+    "reading": "どうわ",
+    "before": "昔の",
+    "after": "を読む。",
+    "meaning": "子ども向けの物語。",
+    "difficulty": 2
+  },
+  {
+    "word": "童謡",
+    "reading": "どうよう",
+    "before": "昔の",
+    "after": "を歌う。",
+    "meaning": "子ども向けの歌。",
+    "difficulty": 2
+  },
+  {
+    "word": "笛",
+    "reading": "ふえ",
+    "before": "音楽で",
+    "after": "を吹く。",
+    "meaning": "息を吹き込んで音を出す楽器。",
+    "difficulty": 1
+  },
+  {
+    "word": "口笛",
+    "reading": "くちぶえ",
+    "before": "歩きながら",
+    "after": "を吹く。",
+    "meaning": "口から息を出して音を鳴らすこと。",
+    "difficulty": 2
+  },
+  {
+    "word": "汽笛",
+    "reading": "きてき",
+    "before": "船の",
+    "after": "が鳴る。",
+    "meaning": "蒸気や空気などで鳴らす合図の笛。",
+    "difficulty": 2
+  },
+  {
+    "word": "波",
+    "reading": "なみ",
+    "before": "海の",
+    "after": "が高い。",
+    "meaning": "水面などの上下の動き。",
+    "difficulty": 1
+  },
+  {
+    "word": "電波",
+    "reading": "でんぱ",
+    "before": "アンテナで",
+    "after": "を受ける。",
+    "meaning": "空間を伝わる電磁波の一種。",
+    "difficulty": 2
+  },
+  {
+    "word": "波長",
+    "reading": "はちょう",
+    "before": "光の",
+    "after": "を調べる。",
+    "meaning": "波の山から次の山までの距離。",
+    "difficulty": 2
+  }
+]
